@@ -38,7 +38,9 @@ function chrome() {
   const headerStart = t.indexOf('<body>');
   const mainStart = t.indexOf('<main class="doc">');
   const mainEnd = t.indexOf('</main>') + '</main>'.length;
-  return { header: t.slice(headerStart, mainStart), footer: t.slice(mainEnd) };
+  const ga = t.slice(t.indexOf("<!-- GA4 -->"), t.indexOf("</head>"));
+  const css = (t.match(/<link rel="stylesheet" href="[^"]*">/) || ["<link rel=\"stylesheet\" href=\"/assets/style.css\">"])[0];
+  return { header: t.slice(headerStart, mainStart), footer: t.slice(mainEnd), ga, css };
 }
 
 function render(p, c, all) {
@@ -82,11 +84,11 @@ function render(p, c, all) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+${c.css}
 <script type="application/ld+json">
 ${JSON.stringify(ld)}
 </script>
-</head>
+${c.ga}</head>
 ${c.header}<main class="doc"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › ${esc(p.title)}</nav>
 <p class="eyebrow">Brain blog · ${fmt(p.date)}${p.updated && p.updated !== p.date ? ' · Updated ' + fmt(p.updated) : ''}</p><h1>${esc(p.title)}</h1>
