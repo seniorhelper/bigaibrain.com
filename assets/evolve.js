@@ -151,14 +151,14 @@
     // ---- tech layer
     tctx.setTransform(1, 0, 0, 1, 0, 0); tctx.clearRect(0, 0, tech.width, tech.height);
     tctx.setTransform(m.s * d, 0, 0, m.sy * d, m.ox * d, m.oy * d);
-    tctx.fillStyle = "rgba(9,12,34,.88)"; tctx.fill(brainPath);
+    tctx.fillStyle = "rgba(16,20,48,.62)"; tctx.fill(brainPath);
     // circuit scanlines
     tctx.save(); tctx.clip(brainPath);
-    tctx.fillStyle = "rgba(90,140,255,.07)";
+    tctx.fillStyle = "rgba(90,140,255,.05)";
     for (var y = BB.y + ((t * 12) % 6); y < BB.y + BB.h; y += 6) tctx.fillRect(BB.x, y, BB.w, 1.2);
     // links
     var P = function (q) { var x = cx + (q.x - cx) * cosr + q.z * sinr; return [x + q.ox, q.y + q.oy]; };
-    tctx.lineWidth = 0.55; tctx.strokeStyle = "rgba(110,170,255,.32)"; tctx.beginPath();
+    tctx.lineWidth = 0.55; tctx.strokeStyle = "rgba(110,170,255,.22)"; tctx.beginPath();
     for (var e = 0; e < E.length; e++) { var a = P(N[E[e][0]]), b = P(N[E[e][1]]); tctx.moveTo(a[0], a[1]); tctx.lineTo(b[0], b[1]); }
     tctx.stroke();
     // neurons: one dot each
@@ -166,7 +166,7 @@
     for (i = 0; i < N.length; i++) {
       p = N[i]; var q = P(p), depth = (p.z * cosr - (p.x - cx) * sinr) / 46, rr = 0.9 + 0.5 * (depth + 1) / 2 + p.f * 1.4;
       var tw = 0.55 + 0.45 * Math.sin(t * 2.2 + p.ph);
-      tctx.fillStyle = col(p.h * 0.35 + hueShift + p.f * 0.4, 0.45 + 0.4 * tw + p.f * 0.3);
+      tctx.fillStyle = col(p.h * 0.35 + hueShift + p.f * 0.4, 0.3 + 0.28 * tw + p.f * 0.22);
       tctx.fillRect(q[0] - rr / 2, q[1] - rr / 2, rr, rr);
     }
     // signals running along the links
@@ -174,14 +174,14 @@
     for (var u = pulses.length - 1; u >= 0; u--) {
       var pu = pulses[u]; pu.t += dt * pu.sp; if (pu.t >= 1) { pulses.splice(u, 1); if (Math.random() < 0.35) fire(((Math.random() * E.length) | 0)); continue; }
       var A = P(N[pu.a]), B2 = P(N[pu.b]), x = A[0] + (B2[0] - A[0]) * pu.t, yy = A[1] + (B2[1] - A[1]) * pu.t;
-      var g = tctx.createRadialGradient(x, yy, 0, x, yy, 5); g.addColorStop(0, "rgba(255,170,240,.95)"); g.addColorStop(1, "rgba(255,120,220,0)");
+      var g = tctx.createRadialGradient(x, yy, 0, x, yy, 4); g.addColorStop(0, "rgba(255,170,240,.6)"); g.addColorStop(1, "rgba(255,120,220,0)");
       tctx.fillStyle = g; tctx.fillRect(x - 5, yy - 5, 10, 10);
     }
     if (pulses.length > 160) pulses.splice(0, pulses.length - 160);
     tctx.globalCompositeOperation = "source-over"; tctx.restore();
     // ---- mask: where the new brain shows through
     var now = performance.now();
-    if (!RM && now > nextGlitch) { glitchUntil = now + 90 + Math.random() * 160; nextGlitch = now + (5200 - evo * 3600) * (0.5 + Math.random()); if (svg) { svg.classList.add("evo-glitch"); setTimeout(function () { svg.classList.remove("evo-glitch"); }, 220); } }
+    if (!RM && now > nextGlitch) { glitchUntil = now + 70 + Math.random() * 90; nextGlitch = now + (9000 - evo * 4000) * (0.6 + Math.random()); if (svg) { svg.classList.add("evo-glitch"); setTimeout(function () { svg.classList.remove("evo-glitch"); }, 220); } }
     var mw = mask.width, mh = mask.height, ms = mw / W;
     mctx.setTransform(1, 0, 0, 1, 0, 0); mctx.clearRect(0, 0, mw, mh);
     mctx.setTransform(m.s * ms, 0, 0, m.sy * ms, m.ox * ms, m.oy * ms);
@@ -202,7 +202,7 @@
     // glitch moments: horizontal slices flash through
     if (now < glitchUntil) {
       var gr = rng((now / 60) | 0);
-      for (var s2 = 0; s2 < 3 + evo * 6; s2++) mctx.fillRect(BB.x, BB.y + gr() * BB.h, BB.w, 3 + gr() * 9);
+      for (var s2 = 0; s2 < 2 + evo * 3; s2++) mctx.fillRect(BB.x, BB.y + gr() * BB.h, BB.w, 3 + gr() * 9);
     }
     // ---- compose: tech layer, cut by the chunky mask
     tctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -211,7 +211,7 @@
     tctx.globalCompositeOperation = "source-over";
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
     if (now < glitchUntil) { // color-split jitter during a glitch
-      ctx.globalAlpha = 0.6; ctx.drawImage(tech, -4 * d, 0); ctx.globalCompositeOperation = "lighter"; ctx.drawImage(tech, 3 * d, 0);
+      ctx.globalAlpha = 0.4; ctx.drawImage(tech, -2 * d, 0); ctx.globalCompositeOperation = "lighter"; ctx.drawImage(tech, 2 * d, 0);
       ctx.globalCompositeOperation = "source-over"; ctx.globalAlpha = 1;
     } else ctx.drawImage(tech, 0, 0);
   }
@@ -264,7 +264,7 @@
       }
       p.h += (lit - p.h) * 0.2;
       var sz = 1.6 + p.h * 2.6 + Math.min(2, Math.hypot(p.vx, p.vy) * 0.3);
-      fctx.fillStyle = p.h > 0.05 ? col(hue + p.hx / FW * 0.3, 0.18 + p.h * 0.6) : "rgba(123,92,255," + (0.13 + 0.05 * Math.sin(t * 1.4 + p.ph)) + ")";
+      fctx.fillStyle = p.h > 0.05 ? col(hue + p.hx / FW * 0.3, 0.12 + p.h * 0.4) : "rgba(123,92,255," + (0.10 + 0.04 * Math.sin(t * 1.4 + p.ph)) + ")";
       fctx.fillRect(p.x - sz / 2, p.y - sz / 2, sz, sz);
     }
   }
