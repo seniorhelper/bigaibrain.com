@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Block or allow AI crawlers? A robots.txt guide | Big AI Brain Blog</title>
+<meta name="description" content="OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.">
+<link rel="canonical" href="https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#fff4e6">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Big AI Brain">
+<meta property="og:title" content="Block or allow AI crawlers? A robots.txt guide | Big AI Brain Blog">
+<meta property="og:description" content="OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.">
+<meta property="og:url" content="https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/">
+<meta property="og:image" content="https://www.bigaibrain.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Big AI Brain Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/#webpage","url":"https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/","name":"Block or allow AI crawlers? A robots.txt guide | Big AI Brain Blog","description":"OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.","isPartOf":{"@id":"https://www.bigaibrain.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.bigaibrain.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.bigaibrain.com/blog/"},{"@type":"ListItem","position":3,"name":"Block or allow AI crawlers? A robots.txt guide","item":"https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/"}]}},{"@type":"BlogPosting","@id":"https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/#post","headline":"Block or allow AI crawlers? A robots.txt guide","description":"OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.","datePublished":"2026-11-07","dateModified":"2026-11-07","author":{"@type":"Organization","name":"Big AI Brain","@id":"https://www.bigaibrain.com/#org"},"publisher":{"@id":"https://www.bigaibrain.com/#org"},"image":"https://www.bigaibrain.com/assets/og-image.png","mainEntityOfPage":"https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/","citation":["https://developers.openai.com/api/docs/bots","https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler","https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers","https://developers.google.com/search/docs/appearance/ai-features"]}]}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/" aria-label="Big AI Brain home">
+      <svg viewBox="0 0 64 56" width="44" height="38" aria-hidden="true"><path d="M12 30C6 28 6 19 12 16 11 10 18 6 24 8 26 3 35 2 38 7 43 4 51 7 52 13 58 14 60 22 55 26 58 31 54 38 48 38 46 43 39 45 35 41 32 45 24 44 22 40 16 41 11 37 13 33 10 32 10 30 12 30Z" fill="#ff8fb1" stroke="#c9356b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="39" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="26" cy="24" r="2" fill="#2b2340"/><circle cx="40" cy="24" r="2" fill="#2b2340"/><path d="M26 32q6 5 12 0" fill="none" stroke="#2b2340" stroke-width="2.5" stroke-linecap="round"/><rect x="29.5" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/><rect x="32.3" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/></svg>
+      <span>Big <b>AI</b> Brain</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#chat">Chat</a>
+      <a href="/#feed">Feed me</a>
+      <a href="/mission/">Mission</a>
+      <a href="/evolution/">Evolution</a>
+      <a href="/learn/">Learn</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+  </div>
+</header>
+<main class="doc"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Block or allow AI crawlers? A robots.txt guide</nav>
+<p class="eyebrow">Brain blog · Nov 7, 2026</p><h1>Block or allow AI crawlers? A robots.txt guide</h1>
+<p class="lead"><b>Short answer:</b> Most small businesses that want to be found should allow the search bots (OAI-SearchBot, Claude-SearchBot, Googlebot) and decide separately about the training bots (GPTBot, ClaudeBot, Google-Extended). Blocking a search bot can remove you from that product's answers; blocking a training bot is a different choice.</p>
+
+<h2>One company, several bots</h2>
+<p>The mistake we see most is treating "AI crawler" as one thing. The big providers split their bots by job, and each has its own robots.txt name. Here is what each company's own documentation says.</p>
+<h2>OpenAI</h2>
+<p>OpenAI's <a href="https://developers.openai.com/api/docs/bots" rel="noopener">bots page</a> lists three:</p>
+<ul>
+<li><b>OAI-SearchBot</b> surfaces sites in ChatGPT's search features. If you block it, your site "will not be shown in ChatGPT search answers, though can still appear as navigational links."</li>
+<li><b>GPTBot</b> crawls content that may be used to train OpenAI's generative AI foundation models. Blocking it signals your content shouldn't be used for training.</li>
+<li><b>ChatGPT-User</b> handles user-initiated actions, such as visiting a page when someone asks a question. OpenAI notes robots.txt rules may not apply to these, and that it doesn't decide whether content appears in Search.</li>
+</ul>
+<p>OpenAI says changes can take about 24 hours to take effect for search.</p>
+<h2>Anthropic</h2>
+<p>Anthropic's <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" rel="noopener">help article</a> describes three bots: <b>ClaudeBot</b> (collects content that could help train its models), <b>Claude-User</b> (fetches pages when a user's question calls for it) and <b>Claude-SearchBot</b> (improves search result quality). Blocking the last two may reduce your visibility in user-directed search results. Anthropic honors the Crawl-delay directive, and advises against blocking by IP address because it can stop the bot from reading your robots.txt at all.</p>
+<h2>Google</h2>
+<p><b>Google-Extended</b> is a separate token that manages whether content Google crawls may be used to train future Gemini models and for grounding in Gemini Apps and Vertex AI. Google's <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" rel="noopener">crawler documentation</a> says it "does not impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search." AI Overviews fall under normal Search eligibility, per Google's <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">AI features page</a>, which also says you can limit what shows in Search with nosnippet, max-snippet or noindex.</p>
+<h2>A sensible default for a local business</h2>
+<pre>User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# Your call: training bots
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+</pre>
+<p>That example lets search products find and cite you while opting out of training use. It's one reasonable choice, not the only one. This site allows all of them, because Big AI Brain's whole idea is that knowledge should be given on purpose, and publishing openly is part of the mission. Your business may feel differently, and that's fine.</p>
+<h2>Caveats</h2>
+<ul>
+<li>robots.txt is a request that well-behaved bots honor. It isn't a lock.</li>
+<li>Bot names and policies change. Re-read the pages above before you edit, and test your file after.</li>
+<li>Copying a block list from a forum can quietly remove you from a search product. Know what each line does.</li>
+</ul>
+<p>Related: <a href="/blog/ai-overviews-small-business-what-google-says/">what Google says about AI Overviews</a>.</p>
+
+<h2>Sources</h2>
+<p>Every factual claim above comes from these pages, which we read on Nov 7, 2026:</p>
+<ul>
+<li><a href="https://developers.openai.com/api/docs/bots" rel="noopener">OpenAI: Overview of OpenAI crawlers</a></li>
+<li><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" rel="noopener">Anthropic: Does Anthropic crawl data from the web, and how can site owners block the crawler?</a></li>
+<li><a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" rel="noopener">Google: Common crawlers (Google-Extended)</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">Google Search Central: AI features and your website</a></li>
+</ul>
+<p class="tiny"><i>How this post was made:</i> drafted with AI help from the sources listed above, then checked and published by the Big AI Brain team. Spot a mistake? Tell us through the Contact link below and we will fix it.</p>
+<h2>Keep reading</h2>
+<ul>
+<li><a href="/blog/ai-agent-vs-chatbot-vs-workflow-small-business/">AI agent vs workflow vs chatbot: what a small business needs</a></li>
+<li><a href="/blog/ai-overviews-small-business-what-google-says/">How to show up in Google AI Overviews: what Google says</a></li>
+<li><a href="/blog/llms-txt-explained-does-it-help/">llms.txt explained: should your site have one?</a></li>
+</ul>
+<p><a href="/blog/">← All posts</a></p>
+</div></main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="/"><span>Big <b>AI</b> Brain</span></a>
+      <p>Built from scratch. Headquartered in Denver, Colorado, and growing up worldwide.</p>
+      <p class="links"><a href="/mission/">Mission</a> · <a href="/evolution/">Evolution</a> · <a href="/library/">Library</a> · <a href="/learn/">Learn</a> · <a href="/blog/">Blog</a> · <a href="/developers/">API</a> · <a href="/terms/">Feeding rules &amp; terms</a> · <a href="/privacy/">Privacy</a> · <a class="eml" href="#" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">Contact</a></p>
+      <p class="tiny">The brain is a learning experiment and can be wrong. Don't use it for medical, legal, money or safety decisions.</p>
+    </div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> Big AI Brain</p>
+  <div class="sig"><svg class="heart" viewBox="0 0 32 29" width="20" height="18" aria-hidden="true"><path d="M16 28 3.5 15.6C-.6 11.5.5 4.4 5.8 2.3 9.2 1 13 2.2 16 5.4 19 2.2 22.8 1 26.2 2.3c5.3 2.1 6.4 9.2 2.3 13.3Z" fill="#e0193a"/></svg><a rel="nofollow" href="https://eyetoad.com/">Need a website, AI agent or your own AI?</a></div>
+</footer>
+
+<script>
+document.querySelectorAll("a.eml").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();try{location.href="mai"+"lto:"+atob(a.getAttribute("data-a"))+String.fromCharCode(64)+atob(a.getAttribute("data-b"));}catch(x){}});});
+document.querySelectorAll("[data-viz]").forEach(function(h){var r=setInterval(function(){if(window.BAB_VISUAL){clearInterval(r);var v=window.BAB_VISUAL(h.getAttribute("data-viz"));if(v)h.appendChild(v);}},50);});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-say]");if(!b)return;try{sessionStorage.setItem("bab_say",b.getAttribute("data-say"));}catch(x){}location.href="/#chat";});
+</script>
+</body>
+</html>

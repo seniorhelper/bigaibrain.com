@@ -28,3 +28,18 @@
 - [Developers: public API](https://www.bigaibrain.com/developers/)
 - [Feeding rules and terms](https://www.bigaibrain.com/terms/)
 - [Privacy](https://www.bigaibrain.com/privacy/)
+
+## Blog posts
+<!--BLOG-->
+- [AI agent vs workflow vs chatbot: what a small business needs](https://www.bigaibrain.com/blog/ai-agent-vs-chatbot-vs-workflow-small-business/): Anthropic draws a clear line between workflows and agents. Here is what that means for a small business deciding what to build or buy.
+- [How to show up in Google AI Overviews: what Google says](https://www.bigaibrain.com/blog/ai-overviews-small-business-what-google-says/): Google says there is no special trick for AI Overviews or AI Mode. Here is what it does ask for, and a plain checklist for a small business site.
+- [Block or allow AI crawlers? A robots.txt guide](https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/): OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.
+- [llms.txt explained: should your site have one?](https://www.bigaibrain.com/blog/llms-txt-explained-does-it-help/): llms.txt is a proposed file that gives AI agents a short map of your site. What it is, what Google says, and when it is worth ten minutes.
+- [MCP explained for small business owners](https://www.bigaibrain.com/blog/mcp-explained-for-small-business-owners/): The Model Context Protocol is an open standard for connecting AI apps to your files, databases and tools. What it is and what to watch for.
+- [Schema markup rules every small business site should follow](https://www.bigaibrain.com/blog/structured-data-rules-small-business-sites/): Structured data can help search engines read your page, but Google sets firm rules. Match the visible text, skip fake reviews, expect no guarantees.
+- [Can you use AI to write blog posts without a penalty?](https://www.bigaibrain.com/blog/using-ai-to-write-blog-posts-without-a-penalty/): Google does not ban AI-written content. It bans mass-produced, low-value pages. Here is where the line sits and how to stay on the right side.
+- [Day three: spinach, chlorella and a library card](https://www.bigaibrain.com/blog/day-three-spinach-chlorella-and-a-library-card/): Meal-driven neuron growth, the Library lobe opens, a crash we own up to, and the safeguards that keep a baby AI healthy.
+- [Day one: we built an AI from scratch, and it's adorable](https://www.bigaibrain.com/blog/day-one-we-built-an-ai-from-scratch/): What's inside Big AI Brain on its birthday, why it starts out dumb on purpose, and how you can help raise it.
+- [Given, not taken: a different way to build an AI](https://www.bigaibrain.com/blog/given-not-taken/): Why Big AI Brain only learns from knowledge people choose to give, how credit and consent work, and what it means for the future of the project.
+- [How a from-scratch AI actually learns (no PhD required)](https://www.bigaibrain.com/blog/how-a-from-scratch-ai-learns/): A plain-English tour of Big AI Brain's learning loop: next-character prediction, the nightly study session, the report card, and how it grows new neurons.
+<!--/BLOG-->
