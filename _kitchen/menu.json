@@ -1,0 +1,2102 @@
+[
+ {
+  "kind": "fact",
+  "prompt": "Blue whale size",
+  "answer": "The blue whale is the largest animal known to have ever lived, longer than three school buses parked in a row. Its heart alone can be about as big as a small car.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What tokens are",
+  "answer": "Language AIs read text in small chunks called tokens. A token can be a short word, part of a long word, or a bit of punctuation. The AI builds a reply by picking one token at a time.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is the ocean salty?",
+  "answer": "Rain slowly wears tiny amounts of minerals out of rocks on land, and rivers carry them to the sea. When ocean water evaporates, the salt stays behind, so over millions of years the sea became salty.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a context window?",
+  "answer": "A context window is how much text an AI can look at in one go, a bit like the size of its desk. If a chat grows longer than the window, the earliest parts can fall off and be forgotten.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Octopus intelligence",
+  "answer": "An octopus has three hearts and blue blood, and it can squeeze through any gap bigger than its hard beak. Octopuses can open jars, solve puzzles, and remember what they learned.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Embeddings in simple words",
+  "answer": "An embedding turns a word or picture into a list of numbers so a computer can compare meanings. Things that mean similar things get similar numbers, so puppy ends up close to dog.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How deep is the deepest part of the ocean?",
+  "answer": "The deepest known spot is the Challenger Deep in the Mariana Trench in the Pacific Ocean, nearly eleven kilometers down. If Mount Everest were dropped in, its peak would still be under more than a mile of water.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What does temperature mean for an AI?",
+  "answer": "Temperature is a dial for how adventurous an AI is when it picks words. A low setting gives safe, predictable answers. A high setting gives more surprising, creative ones, and also more mistakes.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Coral reefs",
+  "answer": "Coral reefs are built by tiny animals called polyps that make hard skeletons of limestone. Reefs cover only a small part of the sea floor, yet they shelter about a quarter of all ocean life.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "AI hallucinations",
+  "answer": "A hallucination is when an AI says something that sounds sure of itself but is wrong or made up. It happens because the AI is built to write believable text, not to look up and check facts.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What causes ocean tides?",
+  "answer": "The Moon's gravity pulls on Earth's oceans and makes the water bulge toward it. As Earth spins, coastlines move through these bulges, so most places get two high tides and two low tides each day.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why should I fact-check AI answers?",
+  "answer": "An AI can sound very sure even when it is wrong. Checking important facts in a trusted book, a teacher, or a few good sources keeps mistakes from spreading. Good thinkers always double-check.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Jellyfish",
+  "answer": "Jellyfish have no brain, no heart, and no bones, yet they have drifted through the oceans for more than five hundred million years. Their bodies are about ninety-five percent water.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What a prompt is",
+  "answer": "A prompt is the message you give an AI to tell it what you want. Clear prompts with details, like who the answer is for and how long it should be, usually get much better replies than short vague ones.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Do sharks have bones?",
+  "answer": "No. A shark's skeleton is made of cartilage, the same bendy material found in your nose and ears. Cartilage is lighter than bone, which helps sharks swim quickly and stay afloat more easily.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I ask a good question?",
+  "answer": "Say what you want, give a little background, and say what kind of answer helps, like a short list or a simple explanation. If the first answer is not right, ask again with more detail.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Tide pools",
+  "answer": "Tide pools are small puddles left on rocky shores when the tide goes out. Starfish, crabs, and sea anemones living there must handle heat, crashing waves, and changing saltiness every single day.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Training data and consent",
+  "answer": "AI learns from huge collections of examples called training data. People care about whether the creators of those examples agreed to their use. Asking for permission and giving credit is part of being fair.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do whales sing?",
+  "answer": "Male humpback whales sing long, changing songs, most likely to attract mates and to communicate over great distances. Sound travels very well in water, so a single song can carry for many kilometers.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Copyright basics",
+  "answer": "Copyright is a rule that gives the maker of a story, song, picture, or program some say over how it is copied and shared. People still debate how it applies to AI, so asking before you borrow is a kind habit.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Lightning heat",
+  "answer": "A bolt of lightning is about five times hotter than the surface of the Sun. It heats the air so suddenly that the air bursts outward with a bang, which we hear as thunder.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do image generators work?",
+  "answer": "An image generator learns patterns from many pictures and their descriptions. To make a new picture, it starts from random noise and slowly adjusts it, step by step, until it matches the words you typed.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a hurricane?",
+  "answer": "A hurricane is a giant spinning storm that forms over warm ocean water. Warm, moist air rises and begins to spin because of Earth's rotation, and the warm sea keeps feeding the storm with energy.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Recommendation algorithms",
+  "answer": "When a video or shop site suggests what to look at next, a recommendation algorithm is guessing. It compares what you and many other people liked before. It can be handy, but it may keep showing you more of the same.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Snowflakes",
+  "answer": "Every snowflake is an ice crystal with six sides or six arms, because of the way water molecules lock together. The exact shape depends on the temperature and wetness of the air it falls through.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How does a spam filter work?",
+  "answer": "A spam filter looks for clues in messages, like strange links, pushy wording, or senders it has never seen. It learns from messages people mark as junk, so it gets better the more examples it sees.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we see lightning before we hear thunder?",
+  "answer": "Light travels almost instantly, but sound is much slower. Count the seconds between a flash and the rumble: every three seconds is roughly one kilometer between you and the lightning.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Self-driving car sensors",
+  "answer": "A self-driving car uses cameras to see, radar to measure distance with radio waves, and sometimes lasers to map the shapes around it. A computer blends all these signals to decide when to steer and brake.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "How heavy a cloud is",
+  "answer": "A fluffy cloud can hold hundreds of tons of water, yet it floats because the tiny droplets are spread out and held up by rising air. When droplets join together and grow heavy, they fall as rain.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Deep Blue and chess",
+  "answer": "In 1997 a computer called Deep Blue beat the reigning world chess champion in a match. It could check millions of moves each second. It was a big milestone, though it only knew how to play chess.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the difference between weather and climate?",
+  "answer": "Weather is what the sky is doing today, like rain or sunshine. Climate is the usual pattern of weather in a place over many years, such as hot, dry summers in a desert.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Computers and the game Go",
+  "answer": "Go has far more possible positions than chess, so brute force was not enough. In 2016 a computer program that learned from practice games beat a top human Go player, which surprised many experts.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Tornadoes",
+  "answer": "A tornado is a narrow funnel of fast-spinning air that reaches from a storm cloud down to the ground. The United States has more tornadoes than any other country, many in a region called Tornado Alley.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What a GPU does",
+  "answer": "A GPU is a chip with thousands of tiny workers that can do many simple calculations at the same moment. It was made for video games, and it turns out to be great for training AI, which needs lots of math at once.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we have seasons?",
+  "answer": "Earth's axis is tilted. As Earth travels around the Sun, each half of the planet takes turns leaning toward it, getting more direct sunlight and longer days. That lean makes summer, not distance from the Sun.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a data center?",
+  "answer": "A data center is a big building full of computers called servers that store files and run websites and apps. It has strong cooling and backup power so everything keeps working all day long.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Fog",
+  "answer": "Fog is simply a cloud that touches the ground. It forms when air near the surface cools enough that water vapor turns into countless tiny floating droplets, which scatter light and blur your view.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "AI and energy use",
+  "answer": "Training and running big AI systems uses a lot of electricity, mostly to power and cool the computers in data centers. Engineers work on more efficient chips and clean power to use less energy.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is it colder at the top of a mountain?",
+  "answer": "Air gets thinner as you climb, so it holds less heat, and rising air spreads out and cools. On average the temperature drops about six degrees Celsius for every thousand meters you go up.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is cloud storage?",
+  "answer": "Cloud storage means your files are kept on computers in a data center instead of only on your own device. You can open them from anywhere with the internet. So the cloud is really someone's computers.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Your heart",
+  "answer": "The heart is a muscle about the size of your fist that beats roughly one hundred thousand times every day. It pumps blood through vessels that would stretch around the whole world more than twice.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Strong secret login words",
+  "answer": "A strong secret login word is long, hard to guess, and different for every account. Several random words strung together work well. Never share it, and a trusted grown-up can help you keep track of them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we have fingerprints?",
+  "answer": "Fingerprints are tiny ridges that help your skin grip objects and make your fingertips more sensitive to touch. Nobody has the same pattern as anyone else, not even identical twins.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is two-step login?",
+  "answer": "Two-step login asks for something extra after your secret word, like a short code sent to a phone. Even if someone learns your secret word, they still cannot get in without the second step.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Bones in the body",
+  "answer": "A baby is born with about three hundred bones, and many of them fuse together as the child grows. An adult has two hundred and six. The thigh bone is the longest and strongest of all.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How does Wi-Fi work?",
+  "answer": "Wi-Fi sends information through the air as invisible radio waves. Your device talks to a small box called a router, which connects to the wider internet by cable. Walls and distance make the signal weaker.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we need to eat vegetables?",
+  "answer": "Vegetables supply vitamins, minerals, and fiber that your body needs to grow, fight germs, and keep digestion working well. Different colors usually mean different helpful nutrients, so eat a rainbow.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "How search engines rank pages",
+  "answer": "A search engine keeps a giant list of web pages and checks which ones best match your words. It looks at the page's content, how fresh it is, and whether other trusted pages link to it. Then it sorts the results.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Stomach acid",
+  "answer": "Your stomach makes a strong acid that helps break down food and destroys many germs that come in with it. A thick layer of slippery mucus lines the stomach wall so the acid does not harm it.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is an API?",
+  "answer": "An API is a menu that lets one program ask another program for something. Like ordering from a waiter, you do not need to know how the kitchen works. You just make a request in the right format and get a reply.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we get goosebumps?",
+  "answer": "Tiny muscles at the base of each hair pull it upright when you are cold or startled. In furry animals this fluffs up the fur to trap warmth, but humans have too little hair for it to help much.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What an AI agent is",
+  "answer": "An AI agent is a program that does not just answer a question but takes steps toward a goal, like searching, using tools, and checking its work. People should still watch what it does and set clear limits.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Lungs",
+  "answer": "Your lungs hold hundreds of millions of tiny air sacs called alveoli. Oxygen moves through their thin walls into your blood, while carbon dioxide moves the other way and is breathed out.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is open source?",
+  "answer": "Open source software has its recipe, the code, shared publicly so anyone can read it, use it, and often improve it. Many people around the world can find bugs and add features together.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do our eyes see color?",
+  "answer": "The retina at the back of your eye has cone cells that respond to red, green, or blue light. Your brain blends the signals from these cones to create every color you see.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Bugs and debugging",
+  "answer": "A bug is a mistake in a computer program that makes it act wrongly. Debugging means hunting it down, often by testing small parts one at a time. In 1947 a real moth was found stuck in an early computer, and the name stuck.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Skin",
+  "answer": "Skin is your body's largest organ. It keeps water in, keeps germs out, helps control your temperature, and renews itself, replacing its outer layer roughly every month.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The abacus",
+  "answer": "The abacus is a counting tool with beads that slide on rods, used for thousands of years in many parts of the world. Each rod stands for a place value, so people can add and subtract quickly by moving beads.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we sweat?",
+  "answer": "Sweat cools you down. When it evaporates from your skin it carries heat away, which keeps your body near its healthy temperature when you exercise or when the weather is hot.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The ENIAC computer",
+  "answer": "ENIAC, finished in 1945, was one of the first big electronic computers. It filled a whole room and used thousands of vacuum tubes. It could do in seconds math that took people many hours.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Jupiter's Great Red Spot",
+  "answer": "The Great Red Spot is a gigantic storm on Jupiter that is wider than Earth. It has been swirling for at least a few hundred years, with winds spinning around its edges at hundreds of kilometers per hour.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The transistor",
+  "answer": "The transistor, invented in 1947, is a tiny switch that controls electricity. It replaced bulky vacuum tubes and made electronics smaller, cheaper, and more reliable. Modern chips hold billions of them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does Saturn have rings?",
+  "answer": "Saturn's rings are made of countless chunks of ice and rock, from dust-sized grains to house-sized boulders, all circling the planet. They may be leftovers from a moon or comet pulled apart by gravity long ago.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The microchip",
+  "answer": "In the late 1950s inventors found a way to put many transistors and wires on one small piece of silicon. This microchip made computers shrink from room-sized machines to things that fit in a pocket.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Comets",
+  "answer": "Comets are balls of ice, dust, and rock. When one swings close to the Sun, heat turns its ice into gas and a glowing tail, sometimes millions of kilometers long, streams away from the Sun.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The personal computer",
+  "answer": "In the 1970s and 1980s computers became small and cheap enough for homes and schools. People could write, draw, and play games on their own desks. This helped millions of people learn to use computers.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How big is the Sun?",
+  "answer": "The Sun is so wide that about one million Earths could fit inside it. Even so, it is only a medium-sized star, and some stars in the universe are hundreds of times wider.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a computer program?",
+  "answer": "A computer program is a list of exact instructions that tells a computer what to do, step by step. Computers follow instructions perfectly, so programmers must be very clear about every step.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Milky Way",
+  "answer": "Our home galaxy holds hundreds of billions of stars arranged in a great spiral. Our solar system sits in one of its arms, about halfway between the center and the outer edge.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What an algorithm is",
+  "answer": "An algorithm is a set of steps for solving a problem, like a recipe. Following steps to sort cards or find the shortest path is an algorithm. Computers use them for almost everything they do.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is Mars red?",
+  "answer": "Mars has lots of iron in its soil and dust, and that iron has rusted, just like an old nail left in the rain. The rust gives the planet its reddish-orange color, which is why it is called the Red Planet.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the internet?",
+  "answer": "The internet is a giant network of connected computers all over the world, joined by cables, radio signals, and satellites. They follow shared rules to send information to each other in tiny packets.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Venus, the hottest planet",
+  "answer": "Venus is hotter than Mercury even though it is farther from the Sun, because its thick carbon dioxide air traps heat. It also spins so slowly that one day on Venus is longer than its whole year.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Websites and browsers",
+  "answer": "A website is a collection of pages stored on a computer called a server. A browser is the program on your device that asks the server for a page and shows it to you. Browsers read the page's code and draw it on screen.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How long does sunlight take to reach Earth?",
+  "answer": "About eight minutes. Light moves incredibly fast, but the Sun is far away, so the sunshine you feel left the Sun about eight minutes earlier. We always see the Sun as it was a short while ago.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Kilobytes to terabytes",
+  "answer": "Computer memory is counted in bytes. A thousand bytes is a kilobyte, a thousand kilobytes is a megabyte, and then come gigabytes and terabytes. A short text is tiny, while a movie takes much more space.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Black holes",
+  "answer": "A black hole is a place where gravity is so strong that nothing, not even light, can escape once it gets too close. Many form when a very large star runs out of fuel and collapses.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Memory versus storage",
+  "answer": "RAM is a computer's short-term memory, where it keeps what it is working on right now. Storage is long-term space for files that stays even when the power is off. RAM is much faster but forgets when switched off.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a shooting star?",
+  "answer": "It is not a star at all. It is a small bit of rock or dust, called a meteoroid, that burns up with a bright streak as it rushes into Earth's atmosphere at very high speed.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The CPU",
+  "answer": "The CPU is the main chip that carries out a computer's instructions, one tiny step after another, billions of times each second. People often call it the brain of the computer, though it only follows instructions.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Tyrannosaurus rex",
+  "answer": "Tyrannosaurus rex lived about sixty-six million years ago and was one of the biggest meat-eating animals ever to walk on land. Its bite was extremely powerful, and its teeth were as long as bananas.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a pixel?",
+  "answer": "A pixel is one tiny dot of color on a screen. A picture is made of thousands or millions of pixels side by side. Your eyes blend them together, so you see a smooth image instead of dots.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do fossils form?",
+  "answer": "When an animal dies and is buried quickly by mud or sand, its hard parts can slowly be replaced by minerals over millions of years. The bone turns to stone but keeps its shape, and we dig it up later.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "File compression",
+  "answer": "Compression makes files smaller by finding repeated patterns and describing them in a shorter way, like writing 'ha x5' instead of 'hahahahaha'. Smaller files send faster and take less room to store.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Birds and dinosaurs",
+  "answer": "Birds are living descendants of small feathered dinosaurs. Many dinosaurs had feathers, so when you watch a sparrow or a chicken you are looking at a distant cousin of Tyrannosaurus rex.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What encryption is",
+  "answer": "Encryption scrambles information so only someone with the right key can read it. When your browser shows a closed padlock, your messages to that site are scrambled while they travel, so others cannot read them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What happened to the dinosaurs?",
+  "answer": "Most scientists agree that a huge asteroid hit Earth about sixty-six million years ago, near where Mexico is today. Dust and smoke blocked sunlight and changed the climate, so many animals and plants died out.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a QR code?",
+  "answer": "A QR code is a square pattern of black and white dots that stores information, like a web address. A phone camera reads the pattern and turns it back into text. Only scan codes from places you trust.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Triceratops",
+  "answer": "Triceratops was a plant-eating dinosaur with three horns and a large bony frill around its neck. It grew about eight or nine meters long, and the horns probably helped it defend itself and show off.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Programming languages",
+  "answer": "A programming language is a way to write instructions that a computer can follow. There are many, such as Python, Scratch, and JavaScript, each good at different jobs. Beginners often start with Scratch's colorful blocks.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do scientists know what color dinosaurs were?",
+  "answer": "Sometimes fossil feathers keep tiny pigment structures called melanosomes. Their shapes match those in living birds, so scientists can work out colors such as black, gray, and reddish brown for some dinosaurs.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do computers need updates?",
+  "answer": "Updates fix bugs, add features, and close weak spots that bad actors could use. Installing them when asked is like fixing a loose lock on a door. Ask a grown-up before you install anything.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Mary Anning, fossil hunter",
+  "answer": "Mary Anning lived in England about two hundred years ago and searched the seaside cliffs of Lyme Regis for fossils. She found some of the first complete skeletons of ancient sea reptiles, and scientists still honor her work.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Machine translation",
+  "answer": "Translation programs turn text from one language into another by learning patterns from lots of text written in both. They are often useful for the main idea, but they can miss jokes and local sayings.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What was the biggest dinosaur?",
+  "answer": "The giants were long-necked plant eaters called sauropods. Argentinosaurus may have reached thirty meters long and weighed as much as ten elephants, though scientists keep revising such estimates as new bones are found.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Computer vision",
+  "answer": "Computer vision is teaching computers to understand pictures. By studying many labeled photos, a program can learn to spot faces, animals, or road signs. It can still be fooled by odd angles and poor light.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Woolly mammoths",
+  "answer": "Woolly mammoths were elephant relatives of the Ice Age, with shaggy fur and long curved tusks. A small group lived on an Arctic island until about four thousand years ago, when the pyramids were already old.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Can an AI feel emotions?",
+  "answer": "No one has shown that today's AI feels anything. It can write words about feelings because it learned from human writing, but writing about sadness is not the same as being sad. It is a tool, not a friend with feelings.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a paleontologist?",
+  "answer": "A paleontologist is a scientist who studies ancient life by digging up and examining fossils. They use brushes, small tools, and careful notes to work out how long-lost animals and plants lived.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Does an AI really understand things?",
+  "answer": "An AI finds patterns in huge amounts of text and pictures, which lets it give useful answers. Whether that counts as understanding is something experts still discuss. It certainly does not live life the way people do.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Honeybee waggle dance",
+  "answer": "When a honeybee finds good flowers, it returns to the hive and does a waggle dance. The angle of the dance shows the direction relative to the Sun, and its length tells the other bees how far to fly.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Bias in training data",
+  "answer": "If the examples an AI learns from leave out some groups or repeat unfair ideas, the AI can copy those problems. That is why builders test carefully and try to include many kinds of people and places in the data.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How many legs does a spider have?",
+  "answer": "Eight, and that means spiders are not insects. Insects have six legs and three body parts, while spiders have eight legs and two body parts, and spiders never have wings or antennae.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Keeping personal info private",
+  "answer": "Personal information, like your full name, school, and home location, should be shared online only with a grown-up's help. Once something is posted or typed into a tool, it can be hard to take back.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Ant colonies",
+  "answer": "Ants live in huge colonies where each one has a job, such as gathering food or caring for young. They follow scent trails left by sisters, and some can carry objects many times heavier than their own bodies.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Chatbots versus search engines",
+  "answer": "A search engine finds existing web pages and points you to them. A chatbot writes a new answer from patterns it learned. Search is good for checking sources, while chatbots are handy for explaining and brainstorming.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do fireflies glow?",
+  "answer": "A chemical reaction inside their bodies mixes oxygen with a light-making substance, producing a cool glow with almost no heat. Each kind flashes its own pattern to find mates in the dark.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What makes something a robot?",
+  "answer": "A robot is a machine that can sense its surroundings, decide what to do, and move or act. It might be a factory arm, a toy, or a rover on Mars. Many robots follow simple rules rather than thinking deeply.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Amber",
+  "answer": "Amber is tree sap that hardened over millions of years. Sometimes an insect was trapped in the sticky sap, and the amber preserved its tiny body so well that scientists can study it today.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "How sensors work",
+  "answer": "A sensor is a part that measures something in the world, like light, sound, heat, or motion, and turns it into signals a computer can use. Phones have many sensors, which is how they know to rotate the screen.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do spiders make webs?",
+  "answer": "Spiders have special glands that make liquid silk. It is pushed out through small tubes called spinnerets and hardens into a thread. Some spider silk is stronger than steel of the same thickness.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Browser cookies",
+  "answer": "A cookie is a small note a website saves in your browser, such as items in your shopping cart or your language choice. Some cookies also follow what you click, which is why sites ask about them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Cicadas",
+  "answer": "Cicadas spend years underground as young nymphs, then climb out in huge numbers to sing, mate, and lay eggs. Some kinds in North America wait thirteen or seventeen years before they appear.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Guessing by halving",
+  "answer": "If you pick a number between one and one hundred, you can always find it in seven guesses by asking higher or lower and picking the middle each time. Computers use this halving idea to search lists very fast.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do mosquitoes bite?",
+  "answer": "Only female mosquitoes bite. They need proteins in blood to make their eggs, while both males and females usually feed on sweet nectar. The itch comes from your body reacting to the mosquito's saliva.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a database?",
+  "answer": "A database is an organized collection of information that a computer can search and update quickly, like a super tidy filing cabinet. School records, shop inventories, and game scores are often kept in databases.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Termite mounds",
+  "answer": "Some termites build towering mounds of mud and saliva, with tunnels that move air in and out. Even in hot weather the inside stays cool and steady, a design that engineers have copied for buildings.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Satellites and GPS",
+  "answer": "GPS uses a group of satellites circling Earth that each broadcast the time. Your phone listens to several and works out how far away each one is, which pins down where you are on the map.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why are bees important to people?",
+  "answer": "Bees carry pollen from flower to flower, which lets many fruits, nuts, and vegetables form. About one out of every three bites of the food we eat depends on pollinators such as bees.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Multiplying by nine",
+  "answer": "To multiply a number from one to ten by nine, hold up ten fingers and fold down the finger for that number. Fingers on the left are the tens and fingers on the right are the ones. Fold the fourth finger and you see three and six: thirty-six.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Redwood trees",
+  "answer": "Coast redwoods in California are the tallest living trees, with some stretching over one hundred meters into the sky. They can live for more than two thousand years and drink water from fog.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is bandwidth?",
+  "answer": "Bandwidth is how much information can travel through an internet connection each second, like the width of a pipe for water. A wider pipe moves more at once, so a big video loads faster than on a narrow one.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What are mushrooms?",
+  "answer": "A mushroom is the fruiting body of a fungus, like an apple on a tree. The main fungus is a web of thin threads called mycelium hidden underground. Fungi are neither plants nor animals.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Pixels, video, and frames",
+  "answer": "A video is just many still pictures shown one after another very quickly. Each picture is a frame, and showing about thirty frames every second tricks your eyes into seeing smooth motion.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Tree rings",
+  "answer": "Each year a tree adds a new ring of wood under its bark, so counting the rings tells you its age. Wide rings show good growing years with plenty of rain, and thin rings show hard, dry years.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Multiplying by eleven",
+  "answer": "To multiply a two-digit number like 23 by eleven, put the sum of its digits between them. Two plus three is five, so 23 times 11 is 253. If the digits add up to ten or more, carry the one to the left digit.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do leaves change color in autumn?",
+  "answer": "As the days get shorter, trees stop making green chlorophyll and the green fades away. That reveals yellow and orange colors that were hiding underneath, and some leaves also make fresh red pigments.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I multiply by ten or a hundred?",
+  "answer": "To multiply by ten, move every digit one place to the left and put a zero at the end, so 47 becomes 470. For a hundred, add two zeros. The digits keep their order but each is worth more.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The wood wide web",
+  "answer": "Underground, fungus threads link to tree roots and swap minerals and water for sugar that the tree makes. This partnership connects many trees in a forest, and it helps them share resources.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Doubling and halving",
+  "answer": "To multiply by four, double the number twice. To multiply by five, multiply by ten and then cut it in half: 18 times 5 is 180 cut in half, which is 90. Breaking a problem into easy pieces makes mental math faster.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the biggest flower in the world?",
+  "answer": "Rafflesia, found in the rainforests of Southeast Asia, can be about a meter wide. It has no leaves or stems, and it smells like rotting meat to attract the flies that carry its pollen.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a fraction?",
+  "answer": "A fraction shows part of a whole. The bottom number tells how many equal parts the whole is cut into, and the top number tells how many of those parts you have. Three out of four slices is three fourths.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Venus flytrap",
+  "answer": "A Venus flytrap snaps shut when an insect touches two of its trigger hairs within a few seconds. It then digests the insect, getting nutrients that its poor, swampy soil does not provide.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Fractions as decimals",
+  "answer": "A fraction is a division in disguise. One half means one divided by two, which is 0.5. One fourth is 0.25 and three fourths is 0.75. A decimal and a fraction can name exactly the same amount.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How old is the oldest tree?",
+  "answer": "Some bristlecone pines growing in the mountains of California are nearly five thousand years old. They grow very slowly in cold, dry, rocky soil, and their dense wood resists rot and insects.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I find ten percent of a number?",
+  "answer": "Percent means out of one hundred. To find ten percent, divide the number by ten, or slide the decimal point one place left. Ten percent of 80 is 8. Twenty percent is just double that, 16.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Bamboo",
+  "answer": "Bamboo is one of the fastest-growing plants on Earth, and some kinds can grow about a meter in a single day. Though it looks like a tree, it is really a tall, woody relative of wheat and rice.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Half and quarter percents",
+  "answer": "Fifty percent is one half, so just divide by two. Twenty-five percent is one fourth, so halve the number twice. A quarter of 60 is 15. Knowing these helps you figure out sale prices and shares quickly.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Is a tomato a fruit or a vegetable?",
+  "answer": "Scientists call it a fruit, because it grows from a flower and holds seeds. Cooks call it a vegetable because it tastes savory rather than sweet, so both answers are right in their own way.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I find the area of a rectangle?",
+  "answer": "Area tells how much flat space a shape covers. For a rectangle, multiply its length by its width. A rectangle 5 units long and 3 units wide covers 15 square units, because it holds three rows of five squares.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Sahara Desert",
+  "answer": "The Sahara in Africa is the largest hot desert in the world, about as big as the United States. Only part of it is sand dunes, and much of the rest is bare rock and gravel plains.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "What perimeter means",
+  "answer": "Perimeter is the total distance around the outside edge of a shape. To find it, add up the lengths of all the sides. A rectangle that is 5 long and 3 wide has a perimeter of 5 plus 3 plus 5 plus 3, which is 16.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the longest river in the world?",
+  "answer": "The Nile in Africa and the Amazon in South America are the top two, and experts still debate which is longer, with both over six thousand kilometers. The Amazon carries far more water than any other river.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Area of a triangle",
+  "answer": "A triangle is exactly half of a rectangle with the same base and height. So multiply the base by the height and cut the answer in half. A triangle with base 6 and height 4 has an area of 12 square units.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Amazon rainforest",
+  "answer": "The Amazon rainforest in South America spreads across nine countries. It is home to roughly one in ten of all known animal and plant species, and its trees release huge amounts of water into the air.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is volume?",
+  "answer": "Volume is how much space something takes up in three dimensions, such as how much water a jar can hold. It is measured in cubic units, like cubic centimeters, or in liters for liquids.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How are mountains made?",
+  "answer": "Most big mountains rise when two pieces of Earth's crust, called plates, push into each other and force the land upward. The Himalayas are still growing by a few millimeters every year.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Volume of a box",
+  "answer": "To find the volume of a box, multiply its length, width, and height. A box 4 long, 3 wide, and 2 tall holds 24 little cubes. You can picture it as two layers, with twelve cubes in each layer.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Antarctica",
+  "answer": "Antarctica is the coldest, windiest, and driest continent. Its ice sheet is up to several kilometers thick and holds most of the fresh water on Earth, and no people live there permanently, only visiting scientists.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Angles in a triangle",
+  "answer": "The three angles inside any triangle always add up to 180 degrees. If you know two of the angles, subtract their total from 180 to find the third. This works for tall, flat, and skinny triangles alike.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the biggest island in the world?",
+  "answer": "Greenland is the largest island, covering more than two million square kilometers, and most of it is buried under a thick sheet of ice. Continents such as Australia are not counted as islands.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Angles in a rectangle",
+  "answer": "Every corner of a rectangle is a right angle, which measures 90 degrees. Four right angles add up to 360 degrees. Any four-sided shape has angles that add up to 360, even if it is lopsided.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Iceland",
+  "answer": "Iceland sits on a crack in the ocean floor where two of Earth's plates pull apart. That is why it has so many volcanoes, hot springs, and geysers, and why many homes there are heated with underground hot water.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Lines of symmetry",
+  "answer": "A shape has a line of symmetry if you can fold it along that line and both halves match perfectly. A square has four lines of symmetry. A circle has endless ones, and the letter A has just one.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the tallest mountain on Earth?",
+  "answer": "Mount Everest is the highest above sea level, at nearly nine kilometers. Mauna Kea in Hawaii is taller if you measure from its base on the ocean floor to its top, but most of it is underwater.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a bar graph?",
+  "answer": "A bar graph uses bars of different heights to compare amounts, like how many students picked each favorite fruit. The taller the bar, the bigger the number. It lets you see the biggest and smallest at a glance.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Grand Canyon",
+  "answer": "The Grand Canyon in Arizona was carved by the Colorado River over millions of years. It is about four hundred and fifty kilometers long, and its walls show layers of rock that are up to two billion years old.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Reading line graphs",
+  "answer": "A line graph connects points to show how something changes over time, like the temperature through a day. If the line climbs, the amount is going up. If it slopes down, it is going down. Flat means no change.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How is the Arctic different from Antarctica?",
+  "answer": "The Arctic is a frozen ocean surrounded by land, while Antarctica is a frozen land surrounded by ocean. Polar bears live only in the Arctic, and penguins live only in the south.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I find an average?",
+  "answer": "The average, or mean, is found by adding up all the numbers and dividing by how many there are. For 4, 6, and 8, the sum is 18, and 18 divided by 3 is 6. It shows what is typical for the group.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Johannes Gutenberg",
+  "answer": "In the fifteenth century, a German printer named Johannes Gutenberg built a printing press that used movable metal letters. Books could then be made quickly and cheaply, which helped ideas spread across Europe.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Median and mode",
+  "answer": "The median is the middle number when values are lined up from smallest to largest. The mode is the value that shows up most often. For 2, 3, 3, 5, 9, the median is 3 and the mode is also 3.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Who invented the wheel?",
+  "answer": "Nobody knows who first made it. The earliest wheels appeared in Mesopotamia roughly five thousand years ago, used first by potters to shape clay, and only later put on carts to carry heavy loads.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Coin flip chances",
+  "answer": "A fair coin has two sides, so heads and tails each have a one in two chance. After heads three times in a row, the next flip is still one in two, because the coin has no memory.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Archimedes' screw",
+  "answer": "Archimedes was a Greek thinker who lived more than two thousand years ago. His screw is a spiral inside a tube that lifts water uphill when turned, and simple versions are still used on farms today.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What are the chances of rolling a six?",
+  "answer": "A standard die has six sides, so each number has a one in six chance. Over many rolls, each number should show up about one sixth of the time, though a short run can look uneven.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Who invented paper?",
+  "answer": "Paper was invented in China about two thousand years ago, and tradition credits an official named Cai Lun. Makers pressed a mash of plant fibers and rags into thin sheets, and the idea slowly spread west.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Rolling two dice",
+  "answer": "When you roll two dice and add them, seven is the most common total. There are six ways to make seven out of thirty-six possible outcomes, but only one way each to make two or twelve.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Thomas Edison",
+  "answer": "Thomas Edison was an American inventor of the eighteen-hundreds. He and his team built a practical electric lightbulb with a glowing carbon thread inside, and also improved the phonograph, which played back recorded sound.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Number patterns",
+  "answer": "A number pattern follows a rule. In 2, 5, 8, 11 you add three each time, so the next number is 14. Finding the rule lets you predict numbers far down the line without writing them all out.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Who invented the telephone?",
+  "answer": "Alexander Graham Bell received the first patent for a working telephone in the year eighteen seventy-six. His device turned the vibrations of a voice into electric signals and back into sound.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Fibonacci numbers",
+  "answer": "In the Fibonacci list, each number is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13, 21. It is named after a mathematician from Italy, and similar counts show up in flower petals and pinecone spirals.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The abacus",
+  "answer": "The abacus is a counting tool with beads sliding on rods. People have used it for thousands of years in Asia and around the Mediterranean, and an expert user can add numbers about as fast as a calculator.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How big is a million?",
+  "answer": "A million is a thousand thousands. If you counted one number every second without stopping, it would take about eleven and a half days to reach a million. It is bigger than it sounds.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How did people tell time before clocks?",
+  "answer": "They used shadows on sundials, dripping water in water clocks, burning candles marked with lines, and sand trickling through timers. Each method measured time by something that moved at a steady pace.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "How big a billion is",
+  "answer": "A billion is a thousand millions. Counting to a billion at one number per second would take about thirty-one years. That is why a billion of anything, even grains of sand, is hard to imagine.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Reading lenses",
+  "answer": "Spectacles with lenses were invented in northern Italy in the late thirteenth century. Early ones were two magnifying lenses held in frames and perched on the nose, a great help to readers and craftsmen as they aged.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Negative numbers",
+  "answer": "Negative numbers are less than zero, like the temperature on a freezing day or a spot below sea level. On a number line they sit to the left of zero. Adding a negative number moves you left.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Who made the first battery?",
+  "answer": "Alessandro Volta, an Italian scientist, built the first battery around the year eighteen hundred by stacking zinc and copper discs with wet cloth between them. The unit called the volt is named after him.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Which is bigger, minus three or minus five?",
+  "answer": "Minus three is bigger. On a number line, numbers farther right are bigger, and minus three is closer to zero than minus five. Think of owing three dollars versus owing five. Owing less is better.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Diwali, festival of lights",
+  "answer": "Diwali is a festival celebrated by many families in India and around the world. Homes glow with small oil lamps and candles, people decorate with colorful patterns, share sweets, and visit friends and relatives.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Metric length units",
+  "answer": "The metric system uses tens to make conversion easy. There are 10 millimeters in a centimeter, 100 centimeters in a meter, and 1000 meters in a kilometer. Moving between units is just shifting a decimal point.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is Lunar New Year?",
+  "answer": "It is the start of a new year in the traditional calendars of China and many other East Asian countries, falling in late January or February. Families gather for feasts, hang red decorations, and watch lanterns and dragon dances.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Measuring weight",
+  "answer": "In the metric system, weight is measured in grams and kilograms, and 1000 grams make one kilogram. A paper clip weighs about one gram, and a liter of water weighs about one kilogram.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Carnival in Brazil",
+  "answer": "Carnival in Rio de Janeiro is a huge street party with music, dancing, and sparkling costumes. Groups called samba schools practice all year to put on parades with giant floats and hundreds of dancers.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Estimating by rounding",
+  "answer": "To estimate, round numbers to ones that are easy to work with. For 49 plus 31, think 50 plus 30 and get about 80. An estimate also helps you check whether an exact answer is sensible.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is the Holi festival?",
+  "answer": "Holi is a spring festival in India and Nepal, sometimes called the festival of colors. People joyfully throw colored powder and splash water at each other, celebrating the end of winter and friendship.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Celsius and Fahrenheit",
+  "answer": "Two scales measure temperature. On Celsius, water freezes at 0 and boils at 100. On Fahrenheit, it freezes at 32 and boils at 212. Many countries use Celsius, while some use Fahrenheit for everyday weather.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Hanami, flower viewing",
+  "answer": "In Japan, families and friends hold picnics under blooming cherry trees in spring, a custom called hanami. The pink blossoms last only a few days, so people enjoy each moment and the beauty of change.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Prime numbers",
+  "answer": "A prime number is bigger than one and can only be divided evenly by one and itself. Two, three, five, seven, and eleven are prime. Six is not, because it can also be split into two groups of three.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do people celebrate harvest festivals?",
+  "answer": "Many cultures around the world gather after the crops are collected to give thanks for food and to celebrate together. Examples include Chuseok in Korea, Sukkot in Israel, and Thanksgiving in North America.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Square numbers",
+  "answer": "A square number is a number multiplied by itself, like 3 times 3 equals 9. The name comes from arranging that many dots in a square grid. The first few are 1, 4, 9, 16, 25, and 36.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Maori haka",
+  "answer": "The haka is a traditional dance of the Maori people of New Zealand, with chanting, stomping, and strong faces. It can show pride, strength, and welcome, and teams, schools, and families perform it at special events.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How many handshakes with four friends?",
+  "answer": "If four friends each shake hands once with everyone else, there are six handshakes. Each person shakes three hands, which gives twelve, but every handshake was counted twice, so divide by two.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a Japanese tea ceremony?",
+  "answer": "It is a calm ritual in which a host carefully prepares and serves powdered green tea called matcha to guests. Every movement is slow and graceful, and the focus is on respect, peace, and being fully in the moment.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "A ball and bat cost one dollar and ten cents?",
+  "answer": "The bat costs one dollar more than the ball. So the ball costs five cents and the bat costs one dollar and five cents, which together make one dollar ten. Many people first say ten cents, but that does not work.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Day of the Dead in Mexico",
+  "answer": "In Mexico, families remember loved ones who have died with a joyful celebration each autumn. They set out marigold flowers, photographs, favorite foods, and colorful sugar skulls at home and in cemeteries.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Units of time",
+  "answer": "A minute has 60 seconds, an hour has 60 minutes, and a day has 24 hours. That means a day holds 1440 minutes. The number sixty is used because it divides evenly in so many ways.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do people greet each other around the world?",
+  "answer": "Greetings differ a lot. People shake hands in many countries, bow in Japan, press their palms together and say namaste in India, and kiss cheeks in parts of Europe and Latin America. All of them mean welcome.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is a ratio?",
+  "answer": "A ratio compares two amounts. If a recipe uses two cups of flour for every one cup of sugar, the ratio is two to one. Doubling the recipe keeps the ratio the same, with four cups and two cups.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Great Pyramid of Giza",
+  "answer": "The Great Pyramid in Egypt was built about forty-five hundred years ago as a tomb for the pharaoh Khufu. It is made of over two million stone blocks and was the tallest human-made structure for thousands of years.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the computer go to the doctor?",
+  "answer": "It caught a virus! The doctor told it to rest, drink plenty of fluids, and stay away from strange email links.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How long is the Great Wall of China?",
+  "answer": "The Great Wall is not one wall but many sections built over about two thousand years. Added together they stretch more than twenty thousand kilometers, though many parts have crumbled over time.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a sleeping dinosaur?",
+  "answer": "A dino-snore! It really knows how to rest.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Colosseum",
+  "answer": "The Colosseum in Rome was finished almost two thousand years ago and could seat roughly fifty thousand people. Its clever arches, tunnels, and stairways let crowds enter and leave quickly to watch shows and contests.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the bicycle fall over?",
+  "answer": "Because it was two-tired! It needed a little rest.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does the Leaning Tower of Pisa lean?",
+  "answer": "The tower was built on soft ground that was weaker on one side, so it began to sink and tilt while workers were still building it. Engineers have since made it steadier, and it is safe to visit today.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call cheese that is not yours?",
+  "answer": "Nacho cheese! Nacho means not yours, but a kind person would share it anyway.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Taj Mahal",
+  "answer": "The Taj Mahal is a white marble tomb in Agra, India, built in the seventeenth century by Emperor Shah Jahan in memory of his wife. It took about twenty years to finish and thousands of workers and artists.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why can't a nose be twelve inches long?",
+  "answer": "Because then it would be a foot! That would make for a very long sniff.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is Stonehenge?",
+  "answer": "Stonehenge is a ring of giant standing stones in England, built about five thousand years ago. Some of the stones were hauled from hills in Wales, more than two hundred kilometers away, long before the wheel was common there.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What gets wetter the more it dries?",
+  "answer": "A towel! It takes the water off you and keeps it for itself.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The Eiffel Tower",
+  "answer": "The Eiffel Tower in Paris was finished in eighteen eighty-nine for a world fair. It is made of iron lattice, and on hot summer days the metal expands so the tower grows a few centimeters taller.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What has keys but cannot open doors?",
+  "answer": "A piano, or a keyboard! Both have lots of keys and make great music or stories.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Who built Machu Picchu?",
+  "answer": "The Inca people built Machu Picchu high in the Andes mountains of Peru about six hundred years ago. Its stone walls were fitted together so tightly, without any mortar, that they have survived many earthquakes.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What goes up when the rain comes down?",
+  "answer": "An umbrella! It opens up to keep you dry.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Petra",
+  "answer": "Petra, in the country of Jordan, is a city carved into rose-colored rock cliffs by a people called the Nabataeans more than two thousand years ago. They built channels and cisterns to bring water to the desert.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the cookie go to the nurse?",
+  "answer": "Because it felt crumby! The nurse said a cup of milk would help.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do arches hold up big buildings?",
+  "answer": "An arch pushes the weight above it outward and down along its curve, so the stones squeeze together instead of breaking apart. The ancient Romans used arches for bridges, aqueducts, and tall buildings.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a bear with no teeth?",
+  "answer": "A gummy bear! It can still enjoy a nice, soft snack.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Solar panels",
+  "answer": "A solar panel is made of thin silicon cells that turn sunlight directly into electricity. They have no moving parts, work even on cloudy days at a lower level, and can power anything from a calculator to a home.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why was the math book so sad?",
+  "answer": "It had too many problems! Luckily, a good friend can help solve them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How does a wind turbine make electricity?",
+  "answer": "Wind pushes the long blades around, which spins a shaft connected to a generator. Inside the generator, magnets move past coils of wire, and that motion pushes electric current into the power lines.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What kind of tree fits in your hand?",
+  "answer": "A palm tree! It is the easiest tree to carry around.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Rechargeable batteries",
+  "answer": "A lithium-ion battery stores energy by moving tiny charged lithium particles from one side to the other. When you plug it in, the charger pushes them back, ready to power your phone again.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the banana go to the doctor?",
+  "answer": "It was not peeling well! The doctor told it to get some rest and take it easy.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How does a light switch work?",
+  "answer": "A switch is a movable gap in a wire. When you flip it on, the gap closes and electricity can flow in a complete loop through the bulb. Flip it off and the gap opens, so the flow stops.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What is a robot's favorite snack?",
+  "answer": "Computer chips! Maybe with a little salt and a lot of bytes.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Electric current",
+  "answer": "Electric current is a flow of tiny charged particles called electrons moving through a wire. Metals such as copper let electrons slide through easily, so they are used for cables, while rubber and plastic block the flow.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a fish with no eyes?",
+  "answer": "A fsh! It lost its i's, but it still swims just fine.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is renewable energy?",
+  "answer": "Renewable energy comes from sources that do not run out, such as sunshine, wind, flowing water, and heat from deep in the Earth. Coal and oil are not renewable because they take millions of years to form.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why do bees have sticky hair?",
+  "answer": "Because they use honeycombs! They are always busy and always buzzing.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Hydropower",
+  "answer": "Hydropower makes electricity from falling water. A dam lets water rush through turbines that spin generators, and old watermills used the same idea to turn heavy stones that ground grain into flour.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What is orange and sounds like a parrot?",
+  "answer": "A carrot! It does not say much, but it is crunchy.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does a battery run out?",
+  "answer": "Inside a battery, chemicals react to push electrons through a circuit. As the reaction goes on, those chemicals get used up, and when too little is left, the battery cannot push any more current.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you get if you cross a snowman with a dog?",
+  "answer": "Frostbite! Luckily, this dog is cold only on the outside and has a warm heart.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Geothermal energy",
+  "answer": "Geothermal energy uses heat from deep underground. Wells bring up hot water and steam that spin turbines to make electricity or are piped straight into buildings to warm them, as in Iceland.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the scarecrow win a prize?",
+  "answer": "Because he was outstanding in his field! He was proud of his hard work.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is an electric generator?",
+  "answer": "A generator is a machine that spins magnets near coils of wire to push electrons along and make electricity. Michael Faraday discovered this idea in the eighteen-thirties, and power stations still depend on it.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What building has the most stories?",
+  "answer": "The library! Every shelf is packed with tales waiting to be read.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Turning sand into windows",
+  "answer": "Clear window panes begin as sand, mixed with soda ash and limestone and heated to about fifteen hundred degrees Celsius until it melts. The liquid cools into a smooth, see-through, hard sheet.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the student eat her homework?",
+  "answer": "Because the teacher said it was a piece of cake! Do not try this at home.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is steel made of?",
+  "answer": "Steel is iron mixed with a small amount of carbon. That tiny change makes it far stronger and tougher than pure iron, which is why bridges, buildings, trains, and cars are all built with it.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a snowman in summer?",
+  "answer": "A puddle! He had a good run while it lasted.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Plastic",
+  "answer": "Most plastic is made from oil, and it is light, cheap, and easy to mold. But it does not rot like wood or paper and can last for hundreds of years, which is why reusing and recycling it matters.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What kind of music do planets like?",
+  "answer": "Nep-tunes! They like music that is out of this world.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How is paper recycled?",
+  "answer": "Old paper is collected, mixed with water into a mushy pulp, cleaned of ink and staples, then pressed flat and dried into new sheets. Paper fibers get shorter each time, so they can be reused about five to seven times.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the tomato turn red?",
+  "answer": "Because it saw the salad dressing! It was a little shy about changing in front of everyone.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Aluminum cans",
+  "answer": "Recycling an aluminum can uses about ninety-five percent less energy than making a new one from raw ore. A recycled can can be melted, made into a new can, and back on a store shelf within about two months.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a magic dog?",
+  "answer": "A labracadabrador! Abracadabra, and it fetches the stick from far away.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does iron rust?",
+  "answer": "When iron meets oxygen and water, they join to make a reddish, flaky material called iron oxide, or rust. Paint and other coatings protect iron by keeping water and air from touching the metal.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why are ghosts such bad liars?",
+  "answer": "Because you can see right through them! It is hard to hide anything when you are see-through.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Concrete",
+  "answer": "Concrete is a mix of cement, sand, gravel, and water that hardens through a chemical reaction into a rock-like material. Ancient Romans made very durable concrete, and some of their buildings still stand today.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What did the ocean say to the beach?",
+  "answer": "Nothing, it just waved! The ocean is friendly like that.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What is rubber made from?",
+  "answer": "Natural rubber comes from latex, a milky sap that is collected from rubber trees by making a shallow cut in the bark. The sap is then thickened and treated, making stretchy material for tires, boots, and balloons.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What is a cat's favorite color?",
+  "answer": "Purr-ple! It looks great on a cozy blanket by the window.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Bricks",
+  "answer": "Bricks are among the oldest building materials. People first dried clay in the sun thousands of years ago, then learned that baking it in a hot oven called a kiln makes bricks much harder and longer lasting.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "What do you call a pig that does karate?",
+  "answer": "A pork chop! It always bows politely before the match.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is recycling helpful?",
+  "answer": "Recycling turns used materials into new things, so we dig up fewer raw materials, use less energy, and send less trash to dumps. Even small habits like sorting cans and paper add up when many people do them.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "joke",
+  "prompt": "Why did the music teacher need a ladder?",
+  "answer": "To reach the high notes! A good ladder is always in tune.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Why ice floats",
+  "answer": "Most liquids get denser as they freeze, but water does the opposite. When it turns to ice its molecules lock into an open pattern that takes up more room, so ice is lighter than water and floats.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Practice makes progress",
+  "answer": "Getting better at anything, from reading to soccer, comes from practice over time. Short, regular practice usually beats one long session. You do not need to be perfect, only a little better than yesterday.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does popcorn pop?",
+  "answer": "Each kernel has a little water sealed inside a hard hull. When heated, the water turns to steam and the pressure builds until the hull bursts, and the starch puffs out into the fluffy white shape we eat.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do mistakes help me learn?",
+  "answer": "When you make a mistake, your brain gets a chance to notice what went wrong and try something new. Everyone who learns something hard makes mistakes along the way, so they are a normal part of getting good.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Magnets",
+  "answer": "Every magnet has a north pole and a south pole. Opposite poles pull toward each other, and matching poles push apart. Earth itself acts like a giant magnet, which is why a navigation needle can point north.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The power of yet",
+  "answer": "Saying 'I can't do it' closes a door, but 'I can't do it yet' leaves it open. Brains grow stronger when they work on hard things, so a tough problem today can become easy later with effort.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does bread rise?",
+  "answer": "Bread dough contains yeast, a tiny living fungus that eats sugar and releases carbon dioxide gas. The gas gets trapped in stretchy dough in little bubbles, which makes the loaf puff up and turn soft and airy.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is asking questions a good thing?",
+  "answer": "Questions are how people discover things. Every invention and discovery started with someone wondering why or how. Asking shows you care to understand, and often other people were wondering the same thing.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "How sound travels",
+  "answer": "Sound is made by vibrations that travel as waves through air, water, or solids. Sound moves about three hundred and forty meters per second in air, and it cannot travel at all through empty space.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Reading every day",
+  "answer": "Reading a little every day builds your vocabulary, your focus, and your imagination. Stories let you see the world through other eyes. Even ten or fifteen minutes with a book you enjoy adds up over a year.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why do we hear echoes?",
+  "answer": "An echo is sound that bounces off a hard, faraway surface, like a cliff or a big empty hall, and returns to your ears a moment after the original sound. Soft materials soak up sound, so they make weaker echoes.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Why teamwork works",
+  "answer": "People working together can do things no one can do alone. Teams share ideas, spot each other's mistakes, and split big jobs into pieces. Good teammates listen, take turns, and cheer for each other.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Friction",
+  "answer": "Friction is the force that slows things down when two surfaces rub together. It lets your shoes grip the floor and makes your hands warm when you rub them, but it also wears machines, so they need oil.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why should I take screen breaks?",
+  "answer": "Looking at a screen for a long time can make your eyes tired and your body stiff. Every so often, stand up, stretch, look out a window, and drink some water. You will feel better and think more clearly.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How does soap clean hands?",
+  "answer": "Soap molecules have one end that grabs oil and dirt and another end that loves water. When you scrub and rinse, the soap pulls grime and germs off your skin and washes them away down the drain.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Resting your eyes",
+  "answer": "A helpful trick for screen time is to look at something far away for twenty seconds, about every twenty minutes. This lets the tiny muscles in your eyes relax so they do not feel strained or dry.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Salt on icy roads",
+  "answer": "Spreading salt on icy roads helps melt the ice because salt lowers the temperature at which water freezes. That makes ice turn to liquid even when the air is a little below zero, and roads become safer.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Sleep and learning",
+  "answer": "While you sleep, your brain sorts out what you learned during the day and stores the important parts. Getting enough rest helps you remember, pay attention, and feel in a good mood the next day.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why does a spoon get hot in a bowl of hot soup?",
+  "answer": "Heat moves from hot places to cooler ones, and metal carries it very well. The fast-moving particles in the soup bump into the spoon and hand on energy all the way up the handle. This is called conduction.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Moving and thinking",
+  "answer": "Running, dancing, and playing outside are good for your body and also your brain. Moving gets blood flowing and can improve your mood and focus, so a quick walk can make homework easier.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Being a good listener",
+  "answer": "A good listener looks at the speaker, stays quiet until the other person finishes, and asks a question about what they said. People feel respected and understood when they are really heard, and friendships grow stronger.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How can I remember things better?",
+  "answer": "Review a little bit often instead of cramming once. Try explaining the idea in your own words, drawing a picture, or making up a silly song. Connecting a new fact to something you already know helps it stick.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How can I make a new friend?",
+  "answer": "Smile, say hi, and ask a question about something the other person likes. Share a game or an activity you both enjoy, and be patient, because friendships grow slowly from many small kind moments.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Teaching someone else",
+  "answer": "One of the best ways to learn something is to explain it to someone else. When you teach, you notice the parts you are unsure about and fill them in. A stuffed animal makes a patient student too.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Saying sorry well",
+  "answer": "A good apology names what you did, says you are sorry, and offers to fix it or do better next time. It does not make excuses. Saying sorry sincerely can heal hurt feelings and rebuild trust.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Breaking big jobs down",
+  "answer": "A huge task feels less scary when you cut it into small steps. Write down the pieces and do one at a time. Finishing each small step gives you a bit of progress and a good feeling to keep going.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What should I do if someone is being left out?",
+  "answer": "Invite them to join you or sit with them. Small acts of kindness can make a big difference to someone who feels alone. If someone is being treated badly, you can also tell a trusted adult.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What should I do when something is too hard?",
+  "answer": "First take a breath. Then try a smaller piece, look at a similar example, or try a different approach. If you are still stuck, ask for help. Asking is smart, and it often leads to learning something new.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Learning from mistakes",
+  "answer": "Everybody makes mistakes, even the greatest scientists and inventors. Mistakes show what does not work yet, and each one teaches something new. People who keep trying and learning from errors usually improve the most.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Staying curious",
+  "answer": "Curiosity means wanting to know more. Look closely at bugs, clouds, machines, and everyday things, and ask how they work. Curious people keep learning all their lives, and it makes the world more interesting.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I stay calm when I feel angry?",
+  "answer": "Stop for a moment and take slow, deep breaths, counting to four as you breathe in and out. You can also walk away, drink some water, or talk to someone you trust. Feelings fade, and calm helps you choose well.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Kindness when others struggle",
+  "answer": "When a friend finds something hard, kind words and patience help a lot. Offering help without making them feel small builds trust. Everyone is good at some things and still learning others.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "The power of teamwork",
+  "answer": "When people share jobs and listen to one another, they can do things no single person could do alone, like building a house or putting on a play. Good teams give everyone a chance to help and celebrate together.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "How do I become a better listener?",
+  "answer": "Look at the person speaking, keep your body still, and wait until they finish before you reply. You can show you heard them by repeating the main point or asking a question about what they said.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Why is it good to say thank you?",
+  "answer": "Saying thank you shows people that you noticed what they did and that you appreciate it. It makes them feel valued, strengthens friendships, and studies suggest thankful people tend to feel happier too.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Learning to ride a bike",
+  "answer": "Almost nobody rides a bike perfectly the first time. People wobble, fall, get up, and try again, and then one day it clicks. Many abilities work this way: trying again is how you get there.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Practice makes progress",
+  "answer": "Nobody is good at something the first time. Brains grow stronger connections each time you practice, so learning to read, swim, or play music improves a little at a time if you keep going with patience.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "fact",
+  "prompt": "Keeping a notebook",
+  "answer": "A small notebook is a great place to write questions, draw ideas, and collect things you learn. Looking back through it later shows how much you have grown. It is your own record of your curiosity.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "What can I do when something feels too hard?",
+  "answer": "Break the big problem into small steps and do one at a time. Take a short rest if you are frustrated, and ask for help when you need it. Asking questions is a smart way to learn, not a sign of weakness.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ },
+ {
+  "kind": "qa",
+  "prompt": "Is it okay to say I do not know?",
+  "answer": "Yes, it is a great thing to say. Nobody knows everything, and admitting it is honest and brave. After saying it, you can add, 'Let's find out,' and turn the question into a new adventure.",
+  "nickname": "All of Humanity",
+  "source": "public"
+ }
+]

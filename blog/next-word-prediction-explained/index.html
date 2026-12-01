@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Next word prediction explained for curious kids | Big AI Brain Blog</title>
+<meta name="description" content="How AI predicts the next word: odds, context, tokens and the creativity dial, in plain English, with a free game to try it yourself.">
+<link rel="canonical" href="https://www.bigaibrain.com/blog/next-word-prediction-explained/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060a1a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Big AI Brain">
+<meta property="og:title" content="Next word prediction explained for curious kids | Big AI Brain Blog">
+<meta property="og:description" content="How AI predicts the next word: odds, context, tokens and the creativity dial, in plain English, with a free game to try it yourself.">
+<meta property="og:url" content="https://www.bigaibrain.com/blog/next-word-prediction-explained/">
+<meta property="og:image" content="https://www.bigaibrain.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Big AI Brain Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261201a">
+<link rel="stylesheet" href="/assets/pro.css?v=20261201b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.bigaibrain.com/blog/next-word-prediction-explained/#webpage","url":"https://www.bigaibrain.com/blog/next-word-prediction-explained/","name":"Next word prediction explained for curious kids | Big AI Brain Blog","description":"How AI predicts the next word: odds, context, tokens and the creativity dial, in plain English, with a free game to try it yourself.","isPartOf":{"@id":"https://www.bigaibrain.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.bigaibrain.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.bigaibrain.com/blog/"},{"@type":"ListItem","position":3,"name":"Next word prediction explained for curious kids","item":"https://www.bigaibrain.com/blog/next-word-prediction-explained/"}]}},{"@type":"BlogPosting","@id":"https://www.bigaibrain.com/blog/next-word-prediction-explained/#post","headline":"Next word prediction explained for curious kids","description":"How AI predicts the next word: odds, context, tokens and the creativity dial, in plain English, with a free game to try it yourself.","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"Big AI Brain","@id":"https://www.bigaibrain.com/#org"},"publisher":{"@id":"https://www.bigaibrain.com/#org"},"image":"https://www.bigaibrain.com/assets/og-image.png","mainEntityOfPage":"https://www.bigaibrain.com/blog/next-word-prediction-explained/","citation":["https://developers.google.com/machine-learning/resources/intro-llms","https://web.stanford.edu/~jurafsky/slp3/","https://en.wikipedia.org/wiki/Large_language_model"]}]}
+</script>
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EJ6XS9LV2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EJ6XS9LV2');</script>
+<script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/" aria-label="Big AI Brain home">
+      <svg viewBox="0 0 64 56" width="44" height="38" aria-hidden="true"><path d="M12 30C6 28 6 19 12 16 11 10 18 6 24 8 26 3 35 2 38 7 43 4 51 7 52 13 58 14 60 22 55 26 58 31 54 38 48 38 46 43 39 45 35 41 32 45 24 44 22 40 16 41 11 37 13 33 10 32 10 30 12 30Z" fill="#ff8fb1" stroke="#c9356b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="39" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="26" cy="24" r="2" fill="#2b2340"/><circle cx="40" cy="24" r="2" fill="#2b2340"/><path d="M26 32q6 5 12 0" fill="none" stroke="#2b2340" stroke-width="2.5" stroke-linecap="round"/><rect x="29.5" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/><rect x="32.3" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/></svg>
+      <span>Big <b>AI</b> Brain</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#chat">Chat</a>
+      <a href="/#feed">Feed me</a>
+      <a class="nav-hot" href="/game/">Play</a>
+      <a href="/evolution/">Evolution</a>
+      <a href="/learn/">Learn</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+  </div>
+</header>
+<main class="doc"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › Next word prediction explained for curious kids</nav>
+<p class="eyebrow">Brain blog · Dec 1, 2026</p><h1>Next word prediction explained for curious kids</h1>
+<p class="lead"><b>Short answer:</b> A language model reads the text so far and gives every possible next piece of text a probability, like "the" 30%, "a" 12%, and so on. It then picks one, adds it to the text, and repeats. Chatbots are this one trick run over and over, which is also why they can sound sure and still be wrong.</p>
+
+<h2>What does "predicting the next word" actually mean?</h2>
+<p>Finish this sentence in your head: "Peanut butter and ___". Most people say "jelly" without thinking. You didn't look anything up. You used what you have seen and heard before, and your brain offered a favorite guess. Next word prediction is that same move done by a computer, at huge scale.</p>
+<p>The <a href="https://developers.google.com/machine-learning/resources/intro-llms" rel="noopener">Google introduction to large language models</a> describes a language model as a system that predicts what comes next in a piece of text. That is the whole job. Everything a chatbot writes, from a bedtime story to a homework hint, is produced one small piece at a time, each piece chosen by asking "what is likely to come next?"</p>
+<h2>Does the AI pick one word or a whole list?</h2>
+<p>A list. This is the part most people don't expect. The model does not hold a single answer; it holds a score for every option it knows. Turn those scores into percentages and you get odds, which statisticians call a probability distribution.</p>
+<p>Here is a small made-up example for the start of a sentence, "The cat sat on the ___":</p>
+<ul>
+<li><b>mat</b>: 40%</li>
+<li><b>floor</b>: 20%</li>
+<li><b>couch</b>: 15%</li>
+<li><b>roof</b>: 5%</li>
+<li><b>moon</b>: 0.1%</li>
+<li>everything else shares the rest</li>
+</ul>
+<p>These numbers are invented to show the idea, not measured from any real model. The shape is what matters: a few likely words near the top, a long tail of unlikely ones, and every option still has some chance.</p>
+<h2>Why does context change the odds?</h2>
+<p>The model never guesses in a vacuum. It looks at the words before the blank, called the context. Change the context and the odds change with it.</p>
+<p>Take "The cat sat on the ___" versus "The astronaut floated near the ___". The first points toward mat and couch; the second points toward ship, station or window. Same blank, different clues, different list.</p>
+<p>Context is also why a model can keep a story straight. If your story already says the cat is named Biscuit, "Biscuit" becomes a much more likely thing to appear later. The standard textbook on this subject, <a href="https://web.stanford.edu/~jurafsky/slp3/" rel="noopener">Speech and Language Processing by Jurafsky and Martin</a> (free from Stanford), builds the idea up from simple word-counting models to modern neural ones, and the core question stays the same: given what came before, what is likely next?</p>
+<h2>Are the pieces really words?</h2>
+<p>Not always. Most chatbots chop text into pieces called <a href="/blog/what-is-a-token-in-ai/">tokens</a>. A token can be a whole common word, part of a longer word, or a single character. So "predicting the next word" is a friendly shortcut for "predicting the next token." Big AI Brain, our from-scratch AI, goes the smallest route and predicts one character at a time, which makes it easy to watch.</p>
+<h2>How does the AI choose from the list?</h2>
+<p>There are two simple strategies, and the difference explains a lot of AI behavior.</p>
+<ol>
+<li><b>Always take the top choice.</b> Reliable, but repetitive and a bit dull. Ask it the same thing twice and you get the same answer.</li>
+<li><b>Roll weighted dice.</b> Pick randomly, but give likelier options more of the dice. "mat" gets chosen about four times in ten; "moon" almost never, but sometimes.</li>
+</ol>
+<p>The setting that tunes this is usually called <b>temperature</b>, or in our game, the creativity dial. Low temperature squeezes the odds toward the favorite, so the AI plays it safe. High temperature flattens the odds, so unusual words get a real shot. Too low and it repeats itself; too high and it writes nonsense. Developer documentation for many models lists temperature as a setting you can turn up or down for exactly this reason.</p>
+<h2>A worked example: three rolls of the dice</h2>
+<p>Start with "The cat sat on the" and use our made-up odds above.</p>
+<ul>
+<li><b>Dial turned low:</b> the AI picks "mat" nearly every time. Result: "The cat sat on the mat."</li>
+<li><b>Dial in the middle:</b> sometimes "mat", sometimes "floor" or "couch". Result: "The cat sat on the couch."</li>
+<li><b>Dial turned high:</b> "roof" and "moon" climb the list. Result: "The cat sat on the moon." Funny, creative, and not very likely true.</li>
+</ul>
+<p>Notice nothing about the AI changed between the three. Only how boldly it picked from the same list.</p>
+<h2>Why does it make mistakes?</h2>
+<p>Because it is choosing what is <i>likely</i>, not checking what is <i>true</i>. If a wrong answer looks like the sort of thing that usually follows, it can score well. Three common causes:</p>
+<ul>
+<li><b>Thin knowledge.</b> If the model rarely saw a topic, its odds are fuzzy and spread out.</li>
+<li><b>Lucky dice.</b> Even a good list has unlikely options, and the dice sometimes land on them.</li>
+<li><b>Confident tone.</b> Fluent sentences are what it is good at, so wrong answers can sound as smooth as right ones.</li>
+</ul>
+<p>That is a good reason to teach kids a simple habit: when an AI tells you a fact, ask "how would we check that?" Wikipedia's article on <a href="https://en.wikipedia.org/wiki/Large_language_model" rel="noopener">large language models</a> is a decent next stop for adults who want the technical background and the known limitations.</p>
+<h2>How can kids try this themselves?</h2>
+<p>Our free game, <a href="/game/">Out-guess the AI</a>, lets you and a tiny AI guess the next word or letter of a sentence. After each guess you can see the AI's odds, then slide the creativity dial and watch the list reshape. Playing a few rounds teaches more than reading about it, and it works well as a ten-minute parent and child activity or a classroom warm-up.</p>
+<p>Some questions to ask while you play:</p>
+<ul>
+<li>When did the AI's top guess beat yours, and when did you win?</li>
+<li>What happens to the odds when you add one more word of context?</li>
+<li>At what dial setting does the sentence stop making sense?</li>
+</ul>
+<p>If you want to see how a from-scratch model gets better at this over time, our lesson on <a href="/learn/how-the-brain-predicts-text/">how the brain predicts text</a> walks through it one step at a time.</p>
+<h2>The short version to remember</h2>
+<p>A chatbot reads, scores every possible next piece, picks one, and repeats. Context shapes the scores, the dial shapes the pick, and nothing in the process checks the facts. Once children see that, AI stops being magic and becomes something they can reason about, question and use well.</p>
+
+<h2>Sources</h2>
+<p>Every factual claim above comes from these pages, which we read on Dec 1, 2026:</p>
+<ul>
+<li><a href="https://developers.google.com/machine-learning/resources/intro-llms" rel="noopener">Google for Developers: Introduction to large language models</a></li>
+<li><a href="https://web.stanford.edu/~jurafsky/slp3/" rel="noopener">Jurafsky and Martin, Speech and Language Processing (Stanford)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Large_language_model" rel="noopener">Wikipedia: Large language model</a></li>
+</ul>
+<p class="tiny"><i>How this post was made:</i> drafted with AI help from the sources listed above, then checked and published by the Big AI Brain team. Spot a mistake? Tell us through the Contact link below and we will fix it.</p>
+<h2>Keep reading</h2>
+<ul>
+<li><a href="/blog/ai-vocabulary-for-kids/">AI vocabulary for kids: 20 words in plain English</a></li>
+<li><a href="/blog/what-is-a-token-in-ai/">What is a token in AI? Plain-English guide</a></li>
+<li><a href="/blog/ai-agent-vs-chatbot-vs-workflow-small-business/">AI agent vs workflow vs chatbot: what a small business needs</a></li>
+</ul>
+<p><a href="/blog/">← All posts</a></p>
+</div></main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="/"><span>Big <b>AI</b> Brain</span></a>
+      <p>Built from scratch. Headquartered in Denver, Colorado, and growing up worldwide.</p>
+      <p class="links"><a href="/game/">Play</a> · <a href="/mission/">Mission</a> · <a href="/evolution/">Evolution</a> · <a href="/library/">Library</a> · <a href="/learn/">Learn</a> · <a href="/blog/">Blog</a> · <a href="/developers/">API</a> · <a href="/terms/">Feeding rules &amp; terms</a> · <a href="/privacy/">Privacy</a> · <a href="https://www.greatairace.com/racers/big-ai-brain/">In the Great AI Race</a> · <a class="eml" href="#" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">Contact</a></p>
+      <p class="tiny">The brain is a learning experiment and can be wrong. Don't use it for medical, legal, money or safety decisions.</p>
+    </div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> Big AI Brain</p>
+  <div class="sig"><svg class="heart" viewBox="0 0 32 29" width="20" height="18" aria-hidden="true"><path d="M16 28 3.5 15.6C-.6 11.5.5 4.4 5.8 2.3 9.2 1 13 2.2 16 5.4 19 2.2 22.8 1 26.2 2.3c5.3 2.1 6.4 9.2 2.3 13.3Z" fill="#e0193a"/></svg><a rel="nofollow" href="https://eyetoad.com/">Need a website, AI agent or your own AI?</a></div>
+</footer>
+
+<script>
+document.querySelectorAll("a.eml").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();try{location.href="mai"+"lto:"+atob(a.getAttribute("data-a"))+String.fromCharCode(64)+atob(a.getAttribute("data-b"));}catch(x){}});});
+document.querySelectorAll("[data-viz]").forEach(function(h){var r=setInterval(function(){if(window.BAB_VISUAL){clearInterval(r);var v=window.BAB_VISUAL(h.getAttribute("data-viz"));if(v)h.appendChild(v);}},50);});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-say]");if(!b)return;try{sessionStorage.setItem("bab_say",b.getAttribute("data-say"));}catch(x){}location.href="/#chat";});
+</script>
+</body>
+</html>

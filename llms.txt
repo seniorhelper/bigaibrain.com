@@ -38,6 +38,9 @@
 
 ## Blog posts
 <!--BLOG-->
+- [AI vocabulary for kids: 20 words in plain English](https://www.bigaibrain.com/blog/ai-vocabulary-for-kids/): Twenty key AI words explained simply, with one-line examples, a printable-style list and tips for parents and teachers.
+- [Next word prediction explained for curious kids](https://www.bigaibrain.com/blog/next-word-prediction-explained/): How AI predicts the next word: odds, context, tokens and the creativity dial, in plain English, with a free game to try it yourself.
+- [What is a token in AI? Plain-English guide](https://www.bigaibrain.com/blog/what-is-a-token-in-ai/): A token is the small piece of text an AI reads and writes. Tokens vs words vs characters, context windows and limits, with simple examples.
 - [AI agent vs workflow vs chatbot: what a small business needs](https://www.bigaibrain.com/blog/ai-agent-vs-chatbot-vs-workflow-small-business/): Anthropic draws a clear line between workflows and agents. Here is what that means for a small business deciding what to build or buy.
 - [How to show up in Google AI Overviews: what Google says](https://www.bigaibrain.com/blog/ai-overviews-small-business-what-google-says/): Google says there is no special trick for AI Overviews or AI Mode. Here is what it does ask for, and a plain checklist for a small business site.
 - [Block or allow AI crawlers? A robots.txt guide](https://www.bigaibrain.com/blog/block-or-allow-ai-crawlers-robots-txt/): OpenAI, Anthropic and Google each run separate bots for training, search and user requests. What each does and what blocking it costs you.

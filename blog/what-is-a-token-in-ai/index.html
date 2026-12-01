@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What is a token in AI? Plain-English guide | Big AI Brain Blog</title>
+<meta name="description" content="A token is the small piece of text an AI reads and writes. Tokens vs words vs characters, context windows and limits, with simple examples.">
+<link rel="canonical" href="https://www.bigaibrain.com/blog/what-is-a-token-in-ai/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060a1a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Big AI Brain">
+<meta property="og:title" content="What is a token in AI? Plain-English guide | Big AI Brain Blog">
+<meta property="og:description" content="A token is the small piece of text an AI reads and writes. Tokens vs words vs characters, context windows and limits, with simple examples.">
+<meta property="og:url" content="https://www.bigaibrain.com/blog/what-is-a-token-in-ai/">
+<meta property="og:image" content="https://www.bigaibrain.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Big AI Brain Blog" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261201a">
+<link rel="stylesheet" href="/assets/pro.css?v=20261201b">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.bigaibrain.com/blog/what-is-a-token-in-ai/#webpage","url":"https://www.bigaibrain.com/blog/what-is-a-token-in-ai/","name":"What is a token in AI? Plain-English guide | Big AI Brain Blog","description":"A token is the small piece of text an AI reads and writes. Tokens vs words vs characters, context windows and limits, with simple examples.","isPartOf":{"@id":"https://www.bigaibrain.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.bigaibrain.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.bigaibrain.com/blog/"},{"@type":"ListItem","position":3,"name":"What is a token in AI? Plain-English guide","item":"https://www.bigaibrain.com/blog/what-is-a-token-in-ai/"}]}},{"@type":"BlogPosting","@id":"https://www.bigaibrain.com/blog/what-is-a-token-in-ai/#post","headline":"What is a token in AI? Plain-English guide","description":"A token is the small piece of text an AI reads and writes. Tokens vs words vs characters, context windows and limits, with simple examples.","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"Big AI Brain","@id":"https://www.bigaibrain.com/#org"},"publisher":{"@id":"https://www.bigaibrain.com/#org"},"image":"https://www.bigaibrain.com/assets/og-image.png","mainEntityOfPage":"https://www.bigaibrain.com/blog/what-is-a-token-in-ai/","citation":["https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them","https://docs.anthropic.com/en/docs/build-with-claude/context-windows","https://en.wikipedia.org/wiki/Byte-pair_encoding","https://developers.google.com/machine-learning/glossary"]}]}
+</script>
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EJ6XS9LV2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EJ6XS9LV2');</script>
+<script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/" aria-label="Big AI Brain home">
+      <svg viewBox="0 0 64 56" width="44" height="38" aria-hidden="true"><path d="M12 30C6 28 6 19 12 16 11 10 18 6 24 8 26 3 35 2 38 7 43 4 51 7 52 13 58 14 60 22 55 26 58 31 54 38 48 38 46 43 39 45 35 41 32 45 24 44 22 40 16 41 11 37 13 33 10 32 10 30 12 30Z" fill="#ff8fb1" stroke="#c9356b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="39" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="26" cy="24" r="2" fill="#2b2340"/><circle cx="40" cy="24" r="2" fill="#2b2340"/><path d="M26 32q6 5 12 0" fill="none" stroke="#2b2340" stroke-width="2.5" stroke-linecap="round"/><rect x="29.5" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/><rect x="32.3" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/></svg>
+      <span>Big <b>AI</b> Brain</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#chat">Chat</a>
+      <a href="/#feed">Feed me</a>
+      <a class="nav-hot" href="/game/">Play</a>
+      <a href="/evolution/">Evolution</a>
+      <a href="/learn/">Learn</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+  </div>
+</header>
+<main class="doc"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/blog/">Blog</a> › What is a token in AI? Plain-English guide</nav>
+<p class="eyebrow">Brain blog · Dec 1, 2026</p><h1>What is a token in AI? Plain-English guide</h1>
+<p class="lead"><b>Short answer:</b> A token is the small chunk of text an AI model reads and writes: sometimes a whole word, sometimes part of a word, sometimes a single character or punctuation mark. Models count their input, output and memory limits in tokens, not words. In English, a token is often roughly three-quarters of a word, but it varies.</p>
+
+<h2>What is a token in AI?</h2>
+<p>Computers don't read letters the way you do. Before a language model can work with a sentence, the sentence is chopped into pieces, and each piece is matched to a number the model understands. Those pieces are tokens. OpenAI's help article <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">What are tokens and how to count them</a> describes them as the pieces of words a model uses to process text, and notes that tokens can be whole words or smaller pieces.</p>
+<p>Think of tokens as LEGO bricks for language. Common words are one big brick. Rare or long words are built from several smaller bricks. Spaces and punctuation get bricks too.</p>
+<h2>Is a token the same as a word?</h2>
+<p>No, and this trips up almost everyone. Here is an illustration. The exact splits depend on the model, so treat these as examples of the idea, not the output of any particular tool:</p>
+<ul>
+<li>"cat" might be one token.</li>
+<li>"unbelievable" might be split into pieces like "un", "believ" and "able".</li>
+<li>"Hello!" might be two tokens: "Hello" and "!".</li>
+<li>A rare name or a long made-up word may break into many small pieces.</li>
+</ul>
+<p>The same help article gives a handy rule of thumb for ordinary English: one token is roughly four characters, or about three-quarters of a word. It is only a rule of thumb. Other languages, code, emoji and unusual spelling often use more tokens for the same amount of meaning.</p>
+<h2>How does text get split into tokens?</h2>
+<p>A step called tokenization does it. Many models learn their list of pieces from lots of text, keeping the pieces that appear often. One popular method, <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding" rel="noopener">byte-pair encoding</a>, starts from tiny units and repeatedly merges the pairs that show up together most often, until it has a vocabulary of useful chunks. That is why "the" becomes one token while a rare word becomes several.</p>
+<p>The finished list of pieces is the model's vocabulary. A model can only read and write pieces from its own list, and different models have different lists, so the same sentence can be a different number of tokens in different systems.</p>
+<h2>Why does Big AI Brain read characters instead?</h2>
+<p>Big AI Brain is a tiny AI built from scratch so families can watch it grow. We chose the simplest possible token: one character. Its list of pieces is just letters, digits, spaces and punctuation, and its job is to guess the next character.</p>
+<p>The trade-offs are real:</p>
+<ul>
+<li><b>Good for learning.</b> With a few dozen pieces, you can see the odds for every option at once.</li>
+<li><b>Good for new words.</b> A character reader can spell anything, even a word nobody has written before.</li>
+<li><b>Slower for long text.</b> A sentence takes many more characters than words, so it takes more steps to write it.</li>
+</ul>
+<p>Larger commercial models use bigger chunks to cover more text per step. Same idea, different brick size. Our lesson on <a href="/learn/how-the-brain-predicts-text/">how the brain predicts text</a> shows the character version in action.</p>
+<h2>What is a context window?</h2>
+<p>A model can only look at a limited amount of text at once. That limit, counted in tokens, is the context window. Anthropic's documentation on <a href="https://docs.anthropic.com/en/docs/build-with-claude/context-windows" rel="noopener">context windows</a> describes it as all the text the model can look back on when generating a response, plus the response itself. Your question, earlier messages and the answer all share the same space.</p>
+<p>Picture a desk with a fixed size. Everything the AI is thinking about has to fit on the desk. When the desk is full, older pages fall off the edge, or the app has to summarize them to make room. This is why a very long chat can seem to "forget" something you said at the start.</p>
+<h2>A worked example: counting a tiny budget</h2>
+<p>Suppose a pretend model has a window of 100 tokens. You paste in a story that takes 70 tokens. That leaves about 30 tokens of room, which is only a short reply, perhaps 20 or so words. Now suppose you also keep the chat going for several rounds. Each new message uses more of the 100, so eventually the oldest part no longer fits.</p>
+<p>Real windows are far bigger than 100, and the exact size depends on the model, so check the documentation of the one you use. The arithmetic is identical, though: input plus output must fit inside the window.</p>
+<h2>Why do tokens matter to people using AI?</h2>
+<ul>
+<li><b>Limits.</b> Long documents may not fit in one go. Splitting them up, or asking for a summary first, helps.</li>
+<li><b>Cost.</b> Many AI services that charge developers do so per token, so longer prompts cost more. Free apps usually hide this, but the limit is still there.</li>
+<li><b>Odd mistakes.</b> Because a model sees pieces rather than letters, tasks like counting the letters in a word can trip it up. It is reading bricks, not spelling.</li>
+</ul>
+<p>The Google glossary of machine learning terms, <a href="https://developers.google.com/machine-learning/glossary" rel="noopener">on Google for Developers</a>, is a good place to look up "token" and other terms as they come up.</p>
+<h2>How can kids see tokens at work?</h2>
+<p>Play <a href="/game/">Out-guess the AI</a>, our free game. You and a tiny AI guess the next word or letter, and you can see the AI's odds for each option. Seeing a short list of pieces with percentages next to them makes the idea of a token click much faster than a definition does. Try a short sentence first, then a longer one, and notice how the AI's confidence changes as it gets more context.</p>
+
+<h2>Sources</h2>
+<p>Every factual claim above comes from these pages, which we read on Dec 1, 2026:</p>
+<ul>
+<li><a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them" rel="noopener">OpenAI Help: What are tokens and how to count them</a></li>
+<li><a href="https://docs.anthropic.com/en/docs/build-with-claude/context-windows" rel="noopener">Anthropic docs: Context windows</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Byte-pair_encoding" rel="noopener">Wikipedia: Byte-pair encoding</a></li>
+<li><a href="https://developers.google.com/machine-learning/glossary" rel="noopener">Google for Developers: Machine learning glossary</a></li>
+</ul>
+<p class="tiny"><i>How this post was made:</i> drafted with AI help from the sources listed above, then checked and published by the Big AI Brain team. Spot a mistake? Tell us through the Contact link below and we will fix it.</p>
+<h2>Keep reading</h2>
+<ul>
+<li><a href="/blog/ai-vocabulary-for-kids/">AI vocabulary for kids: 20 words in plain English</a></li>
+<li><a href="/blog/next-word-prediction-explained/">Next word prediction explained for curious kids</a></li>
+<li><a href="/blog/ai-agent-vs-chatbot-vs-workflow-small-business/">AI agent vs workflow vs chatbot: what a small business needs</a></li>
+</ul>
+<p><a href="/blog/">← All posts</a></p>
+</div></main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="/"><span>Big <b>AI</b> Brain</span></a>
+      <p>Built from scratch. Headquartered in Denver, Colorado, and growing up worldwide.</p>
+      <p class="links"><a href="/game/">Play</a> · <a href="/mission/">Mission</a> · <a href="/evolution/">Evolution</a> · <a href="/library/">Library</a> · <a href="/learn/">Learn</a> · <a href="/blog/">Blog</a> · <a href="/developers/">API</a> · <a href="/terms/">Feeding rules &amp; terms</a> · <a href="/privacy/">Privacy</a> · <a href="https://www.greatairace.com/racers/big-ai-brain/">In the Great AI Race</a> · <a class="eml" href="#" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">Contact</a></p>
+      <p class="tiny">The brain is a learning experiment and can be wrong. Don't use it for medical, legal, money or safety decisions.</p>
+    </div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> Big AI Brain</p>
+  <div class="sig"><svg class="heart" viewBox="0 0 32 29" width="20" height="18" aria-hidden="true"><path d="M16 28 3.5 15.6C-.6 11.5.5 4.4 5.8 2.3 9.2 1 13 2.2 16 5.4 19 2.2 22.8 1 26.2 2.3c5.3 2.1 6.4 9.2 2.3 13.3Z" fill="#e0193a"/></svg><a rel="nofollow" href="https://eyetoad.com/">Need a website, AI agent or your own AI?</a></div>
+</footer>
+
+<script>
+document.querySelectorAll("a.eml").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();try{location.href="mai"+"lto:"+atob(a.getAttribute("data-a"))+String.fromCharCode(64)+atob(a.getAttribute("data-b"));}catch(x){}});});
+document.querySelectorAll("[data-viz]").forEach(function(h){var r=setInterval(function(){if(window.BAB_VISUAL){clearInterval(r);var v=window.BAB_VISUAL(h.getAttribute("data-viz"));if(v)h.appendChild(v);}},50);});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-say]");if(!b)return;try{sessionStorage.setItem("bab_say",b.getAttribute("data-say"));}catch(x){}location.href="/#chat";});
+</script>
+</body>
+</html>
