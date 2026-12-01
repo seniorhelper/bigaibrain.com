@@ -39,7 +39,7 @@ function chrome() {
   const mainStart = t.indexOf('<main class="doc">');
   const mainEnd = t.indexOf('</main>') + '</main>'.length;
   const ga = t.slice(t.indexOf("<!-- GA4 -->"), t.indexOf("</head>"));
-  const css = (t.match(/<link rel="stylesheet" href="[^"]*">/) || ["<link rel=\"stylesheet\" href=\"/assets/style.css\">"])[0];
+  const css = (t.match(/<link rel="stylesheet" href="[^"]*">/g) || ["<link rel=\"stylesheet\" href=\"/assets/style.css\">"]).join("\n");
   return { header: t.slice(headerStart, mainStart), footer: t.slice(mainEnd), ga, css };
 }
 
@@ -71,7 +71,7 @@ function render(p, c, all) {
 <meta name="description" content="${esc(p.description)}">
 <link rel="canonical" href="${url}">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#fff4e6">
+<meta name="theme-color" content="#060a1a">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Big AI Brain">
 <meta property="og:title" content="${esc(p.title)} | Big AI Brain Blog">
@@ -83,7 +83,7 @@ function render(p, c, all) {
 <link rel="alternate" type="application/rss+xml" title="Big AI Brain Blog" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 ${c.css}
 <script type="application/ld+json">
 ${JSON.stringify(ld)}

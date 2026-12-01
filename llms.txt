@@ -12,11 +12,17 @@
 - Safety: automatic filters block curse words, adult content, look-alike spellings, links, emails, phone numbers and addresses; a watchlist holds borderline items for a human; a human approves meals before study; saved brain versions allow rewinding.
 - Report card: bits per character on a fixed held-out test (lower is smarter), plus a held-out slice of real meals. A study session that makes the score worse is discarded.
 - Built-in skills from day one: 171 clean jokes and 30 knock-knock jokes, math that shows its work, a leveling kids math quiz, 76 facts and 18 mini lessons, and an "under the hood" lobe that explains its own code with diagrams and teaches beginners to code.
-- Public read-only API at https://api.bigaibrain.com (ask, stats, journey, learned, leaderboard). See /developers/.
+- Public read-only API at https://api.bigaibrain.com (ask, stats, journey, learned, leaderboard). OpenAPI description: https://www.bigaibrain.com/openapi.json. See /developers/.
+- All of Humanity (since December 1, 2026): common knowledge nobody owns (science, nature, history, how the world works, how AI works, math) written fresh in plain words and credited to the feeder "All of Humanity". These meals count as meals and pass the same filters. On Dec 1, 2026 about 270 such meals moved the brain from the Fish stage toward Toddler.
+- Out-guess the AI (https://www.bigaibrain.com/game/): a free browser game where you and a tiny n-gram AI both guess the next word or letter, with the AI's odds shown, plus a temperature "creativity dial". Teaches next-word prediction, probability, tokens, temperature and hallucinations. Includes a 10-word AI vocabulary for kids.
+- Inside the brain in 3D: the homepage shows a rotating neuron cloud where one dot equals three real neurons from the live API.
+- Great AI Race: Big AI Brain runs in the home-grown exhibition lane of the Great AI Race leaderboard (https://www.greatairace.com/racers/big-ai-brain/), which compares nine AI labs across Money, Reach, Brains, Muscle, Momentum and Openness.
+- The team behind Big AI Brain also builds hackathon projects: Lowtides: Consent Shopping (PayPal AI Hackathon, Nov 2026), Lap Planet (Meta VR Start Developer Competition, Nov 2026) and AIDealFinds (Ship or Die profit hackathon, Nov 16 to Dec 16, 2026).
 - Community: https://allofus.one/
 
 ## Pages
-- [Home: chat, feed, live neuron count, evolution log, FAQ](https://www.bigaibrain.com/)
+- [Home: chat, feed, live neuron count, 3D brain, evolution log, FAQ](https://www.bigaibrain.com/)
+- [AI guessing game: out-guess the AI and see how it predicts the next word](https://www.bigaibrain.com/game/)
 - [Mission and feeding ground rules](https://www.bigaibrain.com/mission/)
 - [Evolution log: snapshots of every upgrade](https://www.bigaibrain.com/evolution/)
 - [Library lobe: openly licensed knowledge, credited by source; how educators can donate](https://www.bigaibrain.com/library/)
@@ -26,6 +32,7 @@
 - [Lesson: the report card](https://www.bigaibrain.com/learn/the-report-card/)
 - [Blog](https://www.bigaibrain.com/blog/)
 - [Developers: public API](https://www.bigaibrain.com/developers/)
+- [OpenAPI description for agents](https://www.bigaibrain.com/openapi.json)
 - [Feeding rules and terms](https://www.bigaibrain.com/terms/)
 - [Privacy](https://www.bigaibrain.com/privacy/)
 

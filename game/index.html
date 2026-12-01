@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Guessing Game: See How AI Predicts the Next Word</title>
+<meta name="description" content="Play a free guessing game and learn how AI predicts the next word. Beat the brain, see its odds, and learn how chatbots work. No signup.">
+<link rel="canonical" href="https://www.bigaibrain.com/game/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#060a1a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Big AI Brain">
+<meta property="og:title" content="Out-guess the AI: a free game that shows how AI predicts">
+<meta property="og:description" content="You and a tiny AI both guess the next word. See its odds, beat its score, and learn how every chatbot really works.">
+<meta property="og:url" content="https://www.bigaibrain.com/game/">
+<meta property="og:image" content="https://www.bigaibrain.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261201a">
+<link rel="stylesheet" href="/assets/pro.css?v=20261201a">
+<style>
+.game-hero{background:radial-gradient(800px 420px at 15% 0%,rgba(140,100,255,.32),transparent 60%),radial-gradient(700px 400px at 95% 20%,rgba(64,224,255,.2),transparent 60%),linear-gradient(180deg,#060a1a,#0a1028); color:#e8ecff; padding:34px 0 56px}
+.game-hero h1{color:#fff; font-size:clamp(36px,5.4vw,60px); margin:.1em 0 .25em}
+.game-hero h1 span{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.game-hero .lead{color:#b9c2e6; max-width:720px}
+.game-hero .crumbs,.game-hero .crumbs a{color:#9aa5cf}
+.g-shell{margin-top:22px; display:grid; grid-template-columns:1fr 300px; gap:20px; align-items:start}
+.g-card{background:rgba(10,16,40,.78); border:1px solid rgba(255,255,255,.14); border-radius:22px; box-shadow:0 30px 80px rgba(0,0,0,.4); overflow:hidden}
+.g-top{display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; padding:14px 16px; border-bottom:1px solid rgba(255,255,255,.1)}
+.g-levels{display:flex; gap:6px; flex-wrap:wrap}
+.g-level{font:600 13.5px/1 var(--ui); color:#cfd6f5; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.16); border-radius:99px; padding:10px 13px; cursor:pointer; min-height:40px}
+.g-level[aria-pressed="true"]{background:var(--grad); color:#fff; border-color:transparent}
+.g-score{display:flex; gap:14px; font:600 13px/1 var(--ui); color:#9aa5cf}
+.g-score b{font:700 22px/1 var(--display); color:#fff; margin-left:4px}
+.g-score .ai b{color:var(--cyan)}
+#gBoard{padding:22px 18px 8px; min-height:330px}
+.g-sentence{font:700 clamp(24px,3.6vw,36px)/1.35 var(--display); color:#fff; margin:6px 0 12px; display:flex; flex-wrap:wrap; gap:.32em; align-items:baseline}
+.g-sentence.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; gap:0; letter-spacing:.02em}
+.g-w.dim{color:#6f7aa6}
+.g-blank{display:inline-block; min-width:2.2em; text-align:center; border-bottom:3px dashed var(--cyan); color:var(--cyan); animation:blink 1.2s ease-in-out infinite}
+.g-blank.done{border-bottom-style:solid; animation:none; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; border-image:var(--grad) 1}
+@keyframes blink{50%{opacity:.45}}
+.g-ask{color:#9aa5cf; margin:0 0 14px}
+.g-opts{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px}
+.g-opt{font:700 18px/1 var(--display); color:#fff; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.2); border-radius:14px; padding:14px 18px; min-width:96px; min-height:52px; cursor:pointer; transition:transform .12s,background .12s}
+.g-opt.mono{font-family:ui-monospace,Consolas,monospace; min-width:70px}
+.g-opt:hover:not(:disabled){transform:translateY(-2px); background:rgba(64,224,255,.16); border-color:rgba(64,224,255,.6)}
+.g-opt:focus-visible{outline:3px solid var(--cyan); outline-offset:2px}
+.g-opt:disabled{cursor:default; opacity:.55}
+.g-opt.right{opacity:1; background:rgba(157,255,110,.18); border-color:var(--lime)}
+.g-opt.wrong{opacity:1; background:rgba(255,90,170,.18); border-color:var(--rose)}
+.g-result{border-top:1px solid rgba(255,255,255,.1); padding-top:12px}
+.g-verdict{font:700 17px/1.4 var(--display); color:#fff; margin:0 0 10px}
+.g-bars{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:12px 14px; margin-bottom:12px}
+.g-bars-t{margin:0 0 8px; font:600 12.5px/1.3 var(--ui); color:#9aa5cf; text-transform:uppercase; letter-spacing:.08em}
+.g-bar{display:grid; grid-template-columns:90px 1fr 44px; gap:10px; align-items:center; margin:6px 0; color:#dfe5ff; font:600 14px/1 var(--ui)}
+.g-bar-t{height:10px; background:rgba(255,255,255,.08); border-radius:99px; overflow:hidden}
+.g-bar-t i{display:block; height:100%; width:0; background:linear-gradient(90deg,#40e0ff,#8c64ff); border-radius:99px; transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.g-bar.hit .g-bar-t i{background:linear-gradient(90deg,#9dff6e,#40e0ff)}
+.g-bar.hit .g-bar-l:after{content:" \2713"; color:var(--lime)}
+.g-bar-v{text-align:right; color:#9aa5cf}
+.g-foot{display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 18px 18px}
+.g-foot .tiny{color:#8f9ac4}
+#gLesson{margin:0 18px 18px; padding:14px 16px; border-radius:14px; background:linear-gradient(135deg,rgba(64,224,255,.12),rgba(255,90,170,.12)); border:1px solid rgba(255,255,255,.14); color:#dfe5ff}
+#gLesson b{font-family:var(--display); color:#fff; font-size:17px}
+#gLesson p{margin:.35em 0 0}
+.g-final{text-align:center; padding:20px 0}
+.g-final-t{font:700 clamp(30px,4vw,44px)/1.1 var(--display); background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; margin:0 0 6px}
+.g-final-s{font:700 18px var(--display); color:#fff}
+.g-final p{color:#b9c2e6; max-width:520px; margin-left:auto; margin-right:auto}
+.g-final .g-opts{justify-content:center}
+.g-temp-l{display:block; color:#fff; font:700 17px var(--display); margin-bottom:10px}
+.g-temp input[type=range]{width:100%; accent-color:#8c64ff; height:32px}
+.g-temp-marks{display:flex; justify-content:space-between; color:#8f9ac4; font:600 12px var(--ui); margin:-2px 0 16px}
+.g-gen{margin-top:16px; display:grid; gap:8px}
+.g-line{margin:0; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); color:#fff; font:600 17px/1.4 var(--display); animation:pop .35s ease-out}
+.g-tag{display:inline-block; margin-left:10px; font:700 11px/1 var(--ui); text-transform:uppercase; letter-spacing:.06em; padding:5px 8px; border-radius:99px; background:rgba(140,100,255,.25); color:#e5dcff; vertical-align:middle}
+@keyframes pop{from{transform:translateY(6px); opacity:0}}
+.g-side{display:grid; gap:14px}
+.g-side .card{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.12); color:#cfd6f5; padding:16px; box-shadow:none}
+.g-side h2{font-size:18px; color:#fff; margin:0 0 6px}
+.g-side p{margin:0; font-size:14.5px}
+.g-side ol{margin:.4em 0 0; padding-left:1.2em; font-size:14.5px}
+#gAfter{margin-top:8px}
+.vocab{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; margin:18px 0 8px; padding:0; list-style:none}
+.vocab li{background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px; box-shadow:var(--shadow)}
+.vocab dfn{font:700 18px var(--display); font-style:normal; display:block; margin-bottom:4px; color:var(--ink)}
+.vocab p{margin:0; color:var(--ink2); font-size:15px}
+.game-sec{padding:56px 0}
+@media (max-width:900px){ .g-shell{grid-template-columns:1fr} .g-bar{grid-template-columns:70px 1fr 40px} }
+@media (prefers-reduced-motion:reduce){ .g-blank{animation:none} .g-line{animation:none} }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":["WebPage","LearningResource"],"@id":"https://www.bigaibrain.com/game/#webpage","url":"https://www.bigaibrain.com/game/","name":"AI Guessing Game: See How AI Predicts the Next Word","description":"A free browser game where you and a tiny AI both guess the next word or letter, with the AI's odds shown, to learn how chatbots and language models predict text.","isPartOf":{"@id":"https://www.bigaibrain.com/#website"},"inLanguage":"en","learningResourceType":"Game","educationalLevel":"Ages 8 and up","teaches":["How AI language models predict the next word","Probability and odds","Tokens and characters","Temperature and AI hallucinations"],"isAccessibleForFree":true,"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.bigaibrain.com/"},{"@type":"ListItem","position":2,"name":"AI guessing game","item":"https://www.bigaibrain.com/game/"}]}},
+ {"@type":"VideoGame","@id":"https://www.bigaibrain.com/game/#game","name":"Out-guess the AI","url":"https://www.bigaibrain.com/game/","description":"Guess the next word, guess the next letter, and turn the creativity dial to see how an AI predicts text.","genre":["Educational","Word game"],"gamePlatform":"Web browser","playMode":"SinglePlayer","applicationCategory":"Game","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://www.bigaibrain.com/#org"}},
+ {"@type":"DefinedTermSet","@id":"https://www.bigaibrain.com/game/#vocab","name":"AI vocabulary for kids","hasDefinedTerm":[
+  {"@type":"DefinedTerm","name":"Model","description":"The part of an AI that has learned patterns and makes guesses."},
+  {"@type":"DefinedTerm","name":"Training","description":"Showing a model lots of examples so it can learn patterns."},
+  {"@type":"DefinedTerm","name":"Prediction","description":"The model's best guess about what comes next."},
+  {"@type":"DefinedTerm","name":"Probability","description":"How likely something is, from 0% (never) to 100% (always)."},
+  {"@type":"DefinedTerm","name":"Token","description":"A small piece of text, like a word or part of a word, that an AI reads and predicts one at a time."},
+  {"@type":"DefinedTerm","name":"Context","description":"The words that came before, which the AI uses to make its guess."},
+  {"@type":"DefinedTerm","name":"Temperature","description":"A setting that makes an AI choose safe, likely words or more surprising ones."},
+  {"@type":"DefinedTerm","name":"Hallucination","description":"When an AI confidently says something that is not true."},
+  {"@type":"DefinedTerm","name":"Neuron","description":"A tiny math unit in a neural network that adds up signals and passes one on."},
+  {"@type":"DefinedTerm","name":"Dataset","description":"The collection of examples an AI learns from."}]},
+ {"@type":"FAQPage","@id":"https://www.bigaibrain.com/game/#faq","mainEntity":[
+  {"@type":"Question","name":"How does AI predict the next word?","acceptedAnswer":{"@type":"Answer","text":"An AI language model looks at the words that came before (the context) and gives every possible next word a probability, based on patterns it learned from lots of example text. Then it picks one, adds it, and repeats. Chatbots write whole answers this way, one small piece at a time."}},
+  {"@type":"Question","name":"Is this game a real AI?","acceptedAnswer":{"@type":"Answer","text":"Yes, a very small one. It counts which word or letter follows which in a practice book of simple sentences and turns those counts into odds. Every round it is rebuilt without the sentence you are playing, so it has never seen that sentence. Big chatbots use neural networks and billions of examples, but the job is the same: predict what comes next."}},
+  {"@type":"Question","name":"Why does AI make mistakes?","acceptedAnswer":{"@type":"Answer","text":"Because it is guessing what usually comes next, not checking facts. When a sentence does not follow a common pattern, or the AI has not seen enough examples, its best guess can be wrong. That is why you should always double-check what an AI tells you."}},
+  {"@type":"Question","name":"What is temperature in AI?","acceptedAnswer":{"@type":"Answer","text":"Temperature is a creativity dial. Low temperature makes the AI pick the most likely word every time, so it is safe but repetitive. High temperature lets it pick less likely words, so it becomes creative, then silly, and can start making things up."}},
+  {"@type":"Question","name":"What age is the AI guessing game for?","acceptedAnswer":{"@type":"Answer","text":"It works for curious kids around 8 and up, families and classrooms. There is no signup, no ads in the game, and nothing you type is sent anywhere."}}]}
+]}
+</script>
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EJ6XS9LV2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EJ6XS9LV2');</script>
+</head>
+<body>
+<a class="skip" href="#game">Skip to the game</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/" aria-label="Big AI Brain home">
+      <svg viewBox="0 0 64 56" width="44" height="38" aria-hidden="true"><path d="M12 30C6 28 6 19 12 16 11 10 18 6 24 8 26 3 35 2 38 7 43 4 51 7 52 13 58 14 60 22 55 26 58 31 54 38 48 38 46 43 39 45 35 41 32 45 24 44 22 40 16 41 11 37 13 33 10 32 10 30 12 30Z" fill="#ff8fb1" stroke="#c9356b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="39" cy="23" r="5" fill="#fff" stroke="#2b2340" stroke-width="2"/><circle cx="26" cy="24" r="2" fill="#2b2340"/><circle cx="40" cy="24" r="2" fill="#2b2340"/><path d="M26 32q6 5 12 0" fill="none" stroke="#2b2340" stroke-width="2.5" stroke-linecap="round"/><rect x="29.5" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/><rect x="32.3" y="32" width="2.6" height="3.4" rx=".8" fill="#fff" stroke="#2b2340" stroke-width="1"/></svg>
+      <span>Big <b>AI</b> Brain</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#chat">Chat</a>
+      <a href="/#feed">Feed me</a>
+      <a class="nav-hot" href="/game/" aria-current="page">Play</a>
+      <a href="/evolution/">Evolution</a>
+      <a href="/learn/">Learn</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="game-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › AI guessing game</nav>
+    <p class="eyebrow">Free game · no signup</p>
+    <h1>Can you <span>out-guess the AI?</span></h1>
+    <p class="lead">Every chatbot works by guessing what comes next. Play against a tiny AI, see its odds for every guess, and find out how AI really "thinks". Three levels, about two minutes each.</p>
+
+    <div class="g-shell">
+      <div class="g-card" id="game" data-level="1">
+        <div class="g-top">
+          <div class="g-levels" role="group" aria-label="Choose a level">
+            <button type="button" class="g-level" data-level="1" aria-pressed="true">1 · Next word</button>
+            <button type="button" class="g-level" data-level="2" aria-pressed="false">2 · Next letter</button>
+            <button type="button" class="g-level" data-level="3" aria-pressed="false">3 · Creativity dial</button>
+          </div>
+          <div class="g-score" aria-live="polite"><span>You<b id="gYou">0</b></span><span class="ai">Brain<b id="gAI">0</b></span><span>Round <b id="gRound" style="font-size:15px">0 / 8</b></span></div>
+        </div>
+        <div id="gBoard"><noscript><p style="color:#fff">The game needs JavaScript turned on.</p></noscript></div>
+        <div class="g-foot"><span class="tiny">Nothing you click is sent anywhere. The AI runs right here in your browser.</span><button type="button" class="btn btn-pink" id="gNext" hidden>Next round</button></div>
+        <div id="gLesson" hidden></div>
+      </div>
+      <aside class="g-side">
+        <div class="card"><h2>How to play</h2><ol><li>Read the sentence.</li><li>Pick the word you think comes next.</li><li>The brain guesses at the same time. Then you both see its odds.</li></ol></div>
+        <div class="card"><h2>Why this matters</h2><p>When an AI sounds sure, it is still guessing. Seeing the odds helps you understand why AI can be brilliant one minute and wrong the next.</p></div>
+        <div class="card" id="gAfter" hidden><h2>Now meet a real one</h2><p>Big AI Brain plays the letter game every night to grow smarter. <a href="/#chat" style="color:var(--cyan)">Chat with it</a> or <a href="/#feed" style="color:var(--cyan)">feed it a fact</a>.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="game-sec">
+  <div class="wrap">
+    <p class="eyebrow">AI vocabulary for kids</p>
+    <h2>10 words that explain how AI works</h2>
+    <p class="lead">You just used every one of these in the game.</p>
+    <ul class="vocab">
+      <li><dfn>Model</dfn><p>The part of an AI that has learned patterns and makes guesses. In the game, the model is the brain's count table.</p></li>
+      <li><dfn>Training</dfn><p>Showing a model lots of examples so it can learn patterns. Our tiny model trained on about 100 simple sentences.</p></li>
+      <li><dfn>Dataset</dfn><p>The collection of examples an AI learns from. Better, cleaner examples make a better AI.</p></li>
+      <li><dfn>Context</dfn><p>The words that came before. More context usually means a better guess.</p></li>
+      <li><dfn>Token</dfn><p>A small piece of text, like a word or part of a word. Chatbots read and write one token at a time.</p></li>
+      <li><dfn>Prediction</dfn><p>The model's best guess about what comes next.</p></li>
+      <li><dfn>Probability</dfn><p>How likely something is, from 0% (never) to 100% (always). Those are the bars you saw.</p></li>
+      <li><dfn>Temperature</dfn><p>The creativity dial. Low is safe and samey; high is surprising and sometimes silly.</p></li>
+      <li><dfn>Hallucination</dfn><p>When an AI confidently says something that isn't true. It happens because the AI predicts, it doesn't check.</p></li>
+      <li><dfn>Neuron</dfn><p>A tiny math unit in a neural network. Big AI Brain grows new ones every time it's fed.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="game-sec" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <div class="faq-list faq">
+      <details><summary>How does AI predict the next word?</summary><p class="faq-a">An AI language model looks at the words that came before (the context) and gives every possible next word a probability, based on patterns it learned from lots of example text. Then it picks one, adds it, and repeats. Chatbots write whole answers this way, one small piece at a time.</p></details>
+      <details><summary>Is this game a real AI?</summary><p class="faq-a">Yes, a very small one. It counts which word or letter follows which in a practice book of simple sentences and turns those counts into odds. Every round it is rebuilt without the sentence you are playing, so it has never seen that sentence. Big chatbots use neural networks and billions of examples, but the job is the same: predict what comes next.</p></details>
+      <details><summary>Why does AI make mistakes?</summary><p class="faq-a">Because it is guessing what usually comes next, not checking facts. When a sentence does not follow a common pattern, or the AI has not seen enough examples, its best guess can be wrong. That is why you should always double-check what an AI tells you.</p></details>
+      <details><summary>What is temperature in AI?</summary><p class="faq-a">Temperature is a creativity dial. Low temperature makes the AI pick the most likely word every time, so it is safe but repetitive. High temperature lets it pick less likely words, so it becomes creative, then silly, and can start making things up.</p></details>
+      <details><summary>What age is the AI guessing game for?</summary><p class="faq-a">It works for curious kids around 8 and up, families and classrooms. There is no signup, no ads in the game, and nothing you type is sent anywhere.</p></details>
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-pink" href="/learn/how-the-brain-predicts-text/">Next: how the real brain predicts text →</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="/"><span>Big <b>AI</b> Brain</span></a>
+      <p>Built from scratch. Headquartered in Denver, Colorado, and growing up worldwide.</p>
+      <p class="links"><a href="/game/">Play</a> · <a href="/mission/">Mission</a> · <a href="/evolution/">Evolution</a> · <a href="/library/">Library</a> · <a href="/learn/">Learn</a> · <a href="/blog/">Blog</a> · <a href="/developers/">API</a> · <a href="/terms/">Feeding rules &amp; terms</a> · <a href="/privacy/">Privacy</a> · <a href="https://www.greatairace.com/racers/big-ai-brain/">In the Great AI Race</a></p>
+      <p class="tiny">The brain is a learning experiment and can be wrong. Don't use it for medical, legal, money or safety decisions.</p>
+    </div>
+  </div>
+  <p class="copy">© 2026 Big AI Brain</p>
+  <div class="sig"><svg class="heart" viewBox="0 0 32 29" width="20" height="18" aria-hidden="true"><path d="M16 28 3.5 15.6C-.6 11.5.5 4.4 5.8 2.3 9.2 1 13 2.2 16 5.4 19 2.2 22.8 1 26.2 2.3c5.3 2.1 6.4 9.2 2.3 13.3Z" fill="#e0193a"/></svg><a rel="nofollow" href="https://eyetoad.com/">Need a website, AI agent or your own AI?</a></div>
+</footer>
+<script src="/assets/game.js?v=20261201a" defer></script>
+</body>
+</html>

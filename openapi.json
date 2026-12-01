@@ -1,0 +1,52 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Big AI Brain public API",
+    "version": "1.0.0",
+    "description": "Read-only API for Big AI Brain, a small AI built from scratch and raised by the public. Ask it a question, read its live stats (neurons, stage, report card), its growth diary, recently learned meals and the top feeders. No key needed. Be gentle: questions are rate limited per IP. The brain is a learning experiment and can be wrong; do not use it for medical, legal, money or safety decisions.",
+    "contact": { "url": "https://www.bigaibrain.com/developers/" }
+  },
+  "servers": [{ "url": "https://api.bigaibrain.com" }],
+  "externalDocs": { "url": "https://www.bigaibrain.com/developers/", "description": "Human-friendly API page" },
+  "paths": {
+    "/api/ask": {
+      "get": {
+        "operationId": "askBrain",
+        "summary": "Ask Big AI Brain something",
+        "description": "Returns the brain's reply and which lobe answered (memory, library, math, jokes, or the growing neural network).",
+        "parameters": [{ "name": "q", "in": "query", "required": true, "schema": { "type": "string", "maxLength": 300 }, "description": "Your question or message." }],
+        "responses": {
+          "200": { "description": "The brain's answer", "content": { "application/json": { "schema": { "type": "object", "properties": { "question": { "type": "string" }, "answer": { "type": "string" }, "lobe": { "type": "string" } } } } } },
+          "429": { "description": "Too many questions from this IP; slow down." }
+        }
+      }
+    },
+    "/api/stats": {
+      "get": {
+        "operationId": "getStats",
+        "summary": "Live stats: neurons, stage, report card, meals",
+        "responses": { "200": { "description": "Stats", "content": { "application/json": { "schema": { "type": "object", "properties": {
+          "neurons": { "type": "integer", "description": "Neurons per hidden layer right now" },
+          "neurons_max": { "type": "integer" },
+          "params": { "type": "integer", "description": "Total connections (parameters)" },
+          "stage": { "type": "object", "description": "Current evolution stage, report card (bpc, lower is smarter) and progress to the next stage" },
+          "library": { "type": "integer", "description": "Openly licensed library cards studied" },
+          "facts_known": { "type": "integer" }, "jokes_known": { "type": "integer" }, "chats": { "type": "integer" },
+          "last_study": { "type": "number", "description": "Unix time of the last study session" }
+        } } } } } }
+      }
+    },
+    "/api/journey": {
+      "get": { "operationId": "getJourney", "summary": "The brain's growth diary (latest 60 entries)", "responses": { "200": { "description": "Diary entries", "content": { "application/json": { "schema": { "type": "object", "properties": { "journey": { "type": "array", "items": { "type": "object", "properties": { "created": { "type": "number" }, "kind": { "type": "string" }, "title": { "type": "string" }, "body": { "type": "string" } } } } } } } } } } }
+    },
+    "/api/learned": {
+      "get": { "operationId": "getLearned", "summary": "The 30 most recently approved meals, with feeder credit", "responses": { "200": { "description": "Recently learned", "content": { "application/json": { "schema": { "type": "object", "properties": { "learned": { "type": "array", "items": { "type": "object", "properties": { "kind": { "type": "string" }, "prompt": { "type": "string" }, "answer": { "type": "string" }, "nickname": { "type": "string" }, "source": { "type": "string" }, "reviewed": { "type": "number" } } } } } } } } } } }
+    },
+    "/api/leaderboard": {
+      "get": { "operationId": "getLeaderboard", "summary": "Top 10 feeders by approved meals", "responses": { "200": { "description": "Leaders", "content": { "application/json": { "schema": { "type": "object", "properties": { "leaders": { "type": "array", "items": { "type": "object", "properties": { "nickname": { "type": "string" }, "approved": { "type": "integer" }, "uses": { "type": "integer" } } } } } } } } } } }
+    },
+    "/api/health": {
+      "get": { "operationId": "getHealth", "summary": "Is the brain awake?", "responses": { "200": { "description": "OK", "content": { "application/json": { "schema": { "type": "object", "properties": { "ok": { "type": "boolean" }, "brain": { "type": "string" } } } } } } } }
+    }
+  }
+}

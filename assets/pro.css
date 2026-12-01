@@ -1,0 +1,147 @@
+/* Big AI Brain "Pro Lab" theme (Dec 2026). Loaded after style.css on every page.
+   Dark neural-lab header, hero and stats; clean light content; Space Grotesk + Inter. */
+:root{
+  --bg:#f4f6fb; --bg2:#eef1fa; --card:#ffffff; --ink:#0e1430; --ink2:#4b5578;
+  --line:rgba(14,20,48,.12); --soft:#eef1ff;
+  --lab:#060a1a; --lab2:#0c1330; --glass:rgba(255,255,255,.06); --glass-b:rgba(255,255,255,.14);
+  --cyan:#40e0ff; --violet:#8c64ff; --rose:#ff5aaa; --lime:#9dff6e;
+  --pink:#ff7ab0; --pink-d:#d23a7a; --purple:#7b5cff; --purple-d:#5a3fe0; --teal:#13c2b3; --yellow:#ffd23f;
+  --grad:linear-gradient(135deg,#40e0ff 0%,#8c64ff 50%,#ff5aaa 100%);
+  --radius:18px; --shadow:0 1px 2px rgba(14,20,48,.06),0 10px 30px rgba(14,20,48,.08);
+  --display:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+[hidden]{display:none!important}
+body{background:var(--bg); color:var(--ink)}
+h1,h2,h3{font-family:var(--display); letter-spacing:-.02em; font-weight:700}
+a{color:var(--purple-d)}
+.eyebrow{font:700 12.5px/1 var(--ui); letter-spacing:.14em; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.lead{color:var(--ink2)}
+.card{border:1px solid var(--line); box-shadow:var(--shadow); border-radius:var(--radius)}
+
+/* buttons */
+.btn{font:700 16px/1 var(--ui); border:1px solid transparent; border-radius:999px; box-shadow:0 6px 20px rgba(140,100,255,.18); padding:14px 22px; color:var(--ink); background:#fff}
+.btn:hover{transform:translateY(-2px); box-shadow:0 10px 28px rgba(140,100,255,.28)}
+.btn:active{transform:translateY(1px); box-shadow:0 3px 10px rgba(140,100,255,.2)}
+.btn-pink{background:var(--grad); color:#fff; text-shadow:0 1px 1px rgba(0,0,0,.18)}
+.btn-yellow{background:rgba(255,255,255,.08); color:#fff; border-color:rgba(255,255,255,.28); box-shadow:none; backdrop-filter:blur(6px)}
+.btn-yellow:hover{background:rgba(255,255,255,.16); box-shadow:none}
+.btn-teal{background:linear-gradient(135deg,#40e0ff,#13c2b3); color:#04121a}
+.btn-purple{background:linear-gradient(135deg,#8c64ff,#5a3fe0); color:#fff}
+.section .btn-yellow,.doc .btn-yellow,.game .btn-yellow{background:#fff; color:var(--ink); border-color:var(--line)}
+.btn:focus-visible,.chips button:focus-visible,.tab:focus-visible,.brain-btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan); outline-offset:3px}
+.icon-btn{border:1px solid var(--line); border-radius:10px}
+
+/* header: dark glass */
+.top{background:rgba(6,10,26,.82); border-bottom:1px solid rgba(255,255,255,.08); backdrop-filter:blur(14px) saturate(140%)}
+.logo{color:#fff; font:700 22px/1 var(--display); letter-spacing:-.02em}
+.logo b{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.logo svg{filter:drop-shadow(0 0 10px rgba(255,90,170,.45))}
+.nav a{color:#cfd6f5; font:600 14.5px/1 var(--ui)}
+.nav a:hover{background:rgba(255,255,255,.08); color:#fff}
+.nav a.nav-hot{color:#fff; background:linear-gradient(135deg,rgba(64,224,255,.22),rgba(255,90,170,.22)); border:1px solid rgba(255,255,255,.18)}
+
+/* hero: the lab */
+.hero{position:relative; background:
+  radial-gradient(900px 480px at 18% 10%, rgba(140,100,255,.30), transparent 60%),
+  radial-gradient(800px 460px at 92% 30%, rgba(64,224,255,.20), transparent 60%),
+  radial-gradient(700px 400px at 50% 110%, rgba(255,90,170,.18), transparent 60%),
+  linear-gradient(180deg,#060a1a 0%,#0a1028 100%); color:#e8ecff; padding:36px 0 56px; overflow:hidden}
+.hero:before{content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px); background-size:44px 44px; mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%); -webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%); pointer-events:none}
+.hero-title{color:#fff; font-size:clamp(40px,6vw,70px); letter-spacing:-.035em}
+.hero-title span{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero-sub{color:#b9c2e6}
+.hero .stage-line{color:#fff; font-family:var(--display)}
+.hero .stage-day,.hero .stage-next{color:#9aa5cf}
+.hero .meter{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); height:10px; border-radius:99px}
+.hero .meter span{background:var(--grad); box-shadow:0 0 14px rgba(140,100,255,.7)}
+.hero .growth div{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); border-radius:14px; box-shadow:none}
+.hero .growth b{color:#fff; font-family:var(--display)}
+.hero .growth span{color:#9aa5cf}
+.hero .tiny,.hero .muted,.hero .evo-label,.hero #evoLabel{color:#9aa5cf}
+.bubble{font:600 16px/1.35 var(--display); border:1px solid rgba(255,255,255,.6); box-shadow:0 8px 30px rgba(64,224,255,.25); color:var(--ink)}
+.bubble:after{border-right:1px solid rgba(255,255,255,.6); border-bottom:1px solid rgba(255,255,255,.6)}
+.brain-btn .brain{filter:drop-shadow(0 18px 40px rgba(255,90,170,.28)) drop-shadow(0 0 60px rgba(140,100,255,.22))}
+.hero-badges{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 16px; padding:0; list-style:none}
+.hero-badges li{font:600 12.5px/1 var(--ui); color:#cfd6f5; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.05); border-radius:99px; padding:8px 11px}
+.hero-badges b{color:var(--lime)}
+
+/* chat (glass on dark) */
+.hero .chat{background:rgba(10,16,40,.72); border:1px solid rgba(255,255,255,.14); box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06); backdrop-filter:blur(10px)}
+.hero .chat-head{background:rgba(255,255,255,.04); border-bottom:1px solid rgba(255,255,255,.1); color:#fff; font:700 16px/1 var(--display)}
+.hero .chat-head strong:before{content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--lime); box-shadow:0 0 10px var(--lime); margin-right:8px; vertical-align:middle}
+.hero .icon-btn{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.16)}
+.hero .log{background:transparent}
+.msg{border:1px solid var(--line); border-radius:16px; box-shadow:none}
+.hero .msg.bot{background:rgba(255,255,255,.07); color:#e8ecff; border-color:rgba(255,255,255,.12)}
+.hero .msg.me{background:linear-gradient(135deg,rgba(64,224,255,.22),rgba(140,100,255,.26)); color:#fff; border-color:rgba(64,224,255,.3)}
+.hero .msg .tag{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); color:#cfd6f5}
+.hero .msg .hint,.hero .typing{color:#9aa5cf}
+.hero .msg a{color:var(--cyan)}
+.hero .msg .acts button{background:rgba(255,255,255,.06); color:#e8ecff; border:1px solid rgba(255,255,255,.18)}
+.hero .msg .acts button.chosen{background:var(--grad); color:#fff}
+.hero .msg pre{background:#030614; color:#d6f8ff; border:1px solid rgba(255,255,255,.12)}
+.hero .viz-wrap{background:#fff; border-radius:12px; padding:6px}
+.chips button{border:1px solid var(--line); border-radius:99px; font:600 13.5px/1 var(--ui)}
+.hero .chips button{background:rgba(255,255,255,.05); color:#dfe5ff; border-color:rgba(255,255,255,.16)}
+.hero .chips button:hover{background:rgba(64,224,255,.14); border-color:rgba(64,224,255,.5)}
+.ask input{border:1px solid var(--line); border-radius:12px}
+.hero .ask input{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.18); color:#fff}
+.hero .ask input::placeholder{color:#8f9ac4}
+.hero .offline-note{background:rgba(255,210,63,.12); color:#ffe9a6; border-bottom:1px solid rgba(255,210,63,.3)}
+
+/* stats band */
+.stats-band{background:linear-gradient(180deg,#0a1028,#0c1330); border-top:1px solid rgba(255,255,255,.08); border-bottom:1px solid rgba(255,255,255,.08)}
+.stat b{font:700 30px/1 var(--display); background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.stat span{color:#9aa5cf}
+.ticker{color:#cfd6f5}
+
+/* content sections */
+.section h2{color:var(--ink)}
+.rules,.evo-card,.hood,.post,.step,.lobes,.leaders,.faq details,.rules-card{border:1px solid var(--line)!important; box-shadow:var(--shadow)!important; border-radius:var(--radius)}
+.hood:hover,.post:hover{transform:translateY(-3px); box-shadow:0 14px 40px rgba(140,100,255,.18)!important}
+.tab{border:1px solid var(--line); border-radius:99px}
+.tab.on{background:var(--ink); color:#fff}
+.field input,.field textarea{border:1px solid var(--line); border-radius:12px}
+.meter{border:1px solid var(--line)}
+.num{background:var(--grad); color:#fff; border:0}
+.path li{border:1px solid var(--line)!important; box-shadow:none!important}
+.path li.now{background:linear-gradient(135deg,rgba(64,224,255,.15),rgba(255,90,170,.15))}
+.faq summary{font-family:var(--display); font-weight:700}
+
+/* footer */
+.foot{background:#060a1a; color:#b9c2e6; border-top:1px solid rgba(255,255,255,.08)}
+.foot a,.foot .links a{color:#dfe5ff}
+.copy,.sig{color:#8f9ac4}
+
+/* new: 3D lab section */
+.lab3d{background:linear-gradient(180deg,#0c1330,#060a1a); color:#e8ecff; padding:64px 0; position:relative; overflow:hidden}
+.lab3d h2{color:#fff}
+.lab3d .lead{color:#b9c2e6}
+.lab3d-grid{display:grid; grid-template-columns:1.25fr 1fr; gap:36px; align-items:center}
+.lab3d-stage{position:relative; aspect-ratio:1.15; border-radius:22px; border:1px solid rgba(255,255,255,.12); background:radial-gradient(circle at 50% 45%,rgba(140,100,255,.18),transparent 65%),#040816; overflow:hidden; touch-action:pan-y; cursor:grab}
+.lab3d-stage canvas{position:absolute; inset:0; width:100%; height:100%}
+.lab3d-hud{position:absolute; left:14px; bottom:12px; right:14px; display:flex; justify-content:space-between; gap:8px; font:600 12px/1.2 var(--ui); color:#9aa5cf; pointer-events:none}
+.lab3d-hud b{color:#fff; font-family:var(--display)}
+.lab3d-legend{list-style:none; padding:0; margin:18px 0; display:grid; gap:10px}
+.lab3d-legend li{display:flex; gap:12px; align-items:flex-start; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:12px 14px; color:#cfd6f5}
+.lab3d-legend i{flex:0 0 12px; height:12px; border-radius:50%; margin-top:4px}
+.lab3d-legend b{color:#fff}
+
+/* new: game teaser + kitchen */
+.teaser{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+.teaser .card{padding:26px; position:relative; overflow:hidden}
+.teaser .card h3{font-size:24px}
+.teaser .card.dark{background:linear-gradient(135deg,#0c1330,#1b1150); color:#e8ecff; border-color:transparent}
+.teaser .card.dark h3{color:#fff}
+.teaser .card.dark p{color:#b9c2e6}
+.guess-demo{display:flex; gap:6px; flex-wrap:wrap; margin:14px 0 18px; font:700 15px/1 var(--display)}
+.guess-demo span{padding:9px 11px; border-radius:10px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14)}
+.guess-demo span.hi{background:var(--grad); color:#fff; border-color:transparent}
+.kitchen-badge{display:inline-flex; align-items:center; gap:8px; font:700 13px/1 var(--ui); padding:8px 12px; border-radius:99px; background:#eafbe6; color:#1e6b2c; border:1px solid #bfe9b5}
+.race-strip{display:flex; align-items:center; gap:16px; flex-wrap:wrap; justify-content:space-between; padding:18px 22px; margin-top:22px; border-radius:var(--radius); background:linear-gradient(135deg,#060a1a,#16124a); color:#dfe5ff; border:1px solid rgba(255,255,255,.1)}
+.race-strip b{color:#fff; font-family:var(--display); font-size:18px}
+.race-strip a{color:var(--cyan); font-weight:700}
+
+@media (max-width:980px){ .lab3d-grid,.teaser{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .btn:hover,.hood:hover,.post:hover{transform:none} }
